@@ -9,6 +9,8 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 | [1페이지 핵심 보고](skills/one-page-brief/SKILL.md) | 검증 결과를 한 장으로 보고하고 결정이 필요할 때 | 결론, 근거, 적용 범위와 다음 판단 조건 |
 | [RFP 작성과 대응](skills/rfp/SKILL.md) | 제안요청서를 작성하거나 접수한 요청에 대응할 때 | 요구사항과 증빙, 평가 및 검수표, [OptiMesh 가상 예시](skills/rfp/examples/optimesh-rfp-20261126-v1.md) |
 
+[금융앱 리워드 실습](examples/reward-conditions-20261207-v1/README.md)에서 가상 관찰을 읽고, 한 장 보고를 작성한 뒤 과장된 주장을 찾아보세요.
+
 ## 사용 방법
 
 저장소에서 원하는 `SKILL.md`를 열어 도구에 읽혀도 됩니다. 프로젝트에서 계속 쓰려면 스킬 폴더 전체를 Codex의 `.agents/skills/` 또는 Claude Code의 `.claude/skills/`에 복사한 뒤 새 세션에서 해당 스킬을 선택하세요. [Codex 스킬 경로](https://developers.openai.com/api/reference/cli), [Claude Code 스킬 안내](https://code.claude.com/docs/en/skills)
