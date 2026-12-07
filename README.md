@@ -11,6 +11,8 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 [금융앱 리워드 실습](examples/reward-conditions-20261207-v1/README.md)에서 가상 관찰을 읽고, 범위 정리, 한 장 보고, 결과 검증, 모의 발주와 응답 검토까지 진행하세요.
 
+실습 도중 RFP 대응표가 5열로 보이면 이전 양식입니다. [같은 버전의 자료로 실습하기](https://github.com/jhheo51-arch/workflow-atlas-public/blob/fb9de5bb11d9c61fa745c4b7672b47e767c452d6/examples/reward-conditions-20261207-v1/README.md)를 열어 이어가세요.
+
 ## 사용 방법
 
 저장소에서 원하는 `SKILL.md`를 열어 도구에 읽혀도 됩니다. 프로젝트에서 계속 쓰려면 스킬 폴더 전체를 Codex의 `.agents/skills/` 또는 Claude Code의 `.claude/skills/`에 복사한 뒤 새 세션에서 해당 스킬을 선택하세요. [Codex 스킬 경로](https://developers.openai.com/api/reference/cli), [Claude Code 스킬 안내](https://code.claude.com/docs/en/skills)
