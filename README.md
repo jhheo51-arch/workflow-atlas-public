@@ -9,7 +9,7 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 | [1페이지 핵심 보고](skills/one-page-brief/SKILL.md) | 검증 결과를 한 장으로 보고하고 결정이 필요할 때 | 결론, 근거, 적용 범위와 다음 판단 조건 |
 | [RFP 작성과 대응](skills/rfp/SKILL.md) | 제안요청서를 작성하거나 접수한 요청에 대응할 때 | 요구사항과 증빙, 평가 및 검수표, [OptiMesh 가상 예시](skills/rfp/examples/optimesh-rfp-20261126-v1.md) |
 
-[금융앱 리워드 실습](examples/reward-conditions-20261207-v1/README.md)에서 가상 관찰을 읽고, 한 장 보고를 작성한 뒤 과장된 주장을 찾아보세요.
+[금융앱 리워드 실습](examples/reward-conditions-20261207-v1/README.md)에서 가상 관찰을 읽고, 범위 정리, 한 장 보고, 결과 검증, 모의 발주와 응답 검토까지 진행하세요.
 
 ## 사용 방법
 

@@ -35,3 +35,7 @@ description: 업무 책임자가 결정을 내릴 수 있도록 프로젝트, �
 - 숫자를 계산하고 근거를 부여한 뒤 문장으로 옮기는 방식과, 목표 표본과 관찰 기간을 채울 때까지 확대 판단을 미루는 방식을 참고했다. [exec-brief-agent](https://github.com/jhheo51-arch/exec-brief-agent), [CRM LOOP](https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CASE-REVISIT-DECISION.md)
 - 한국어 보고 요지와 구두보고, 문제와 조치의 대응 순서, 한 쪽 렌더링 확인을 적용했다. [kr-work-report](https://github.com/mohitagw15856/pm-claude-skills/blob/04a88f1dd531f5afb152eddc67e0370eede6f288/skills/kr-work-report/SKILL.md), [one-pager-report](https://github.com/commetee12-source/one-pager-report-skill/blob/eabb884d986e04d55a46829334adae769887e5f1/SKILL.md)
 - 원문에서 확인하지 못한 주장을 따로 추적하고, 필요할 때 현상 유지안과 비교하는 방식을 적용했다. [Executive Summary](https://github.com/SkillMedev/skills/blob/main/skills/executive-summary/SKILL.md), [Executive One-Pager](https://github.com/edwinjosechittilappilly/slipway/blob/15b03a54c141bf94fde314b4f2e74cdcc7f82727/skills/exec-one-pager/SKILL.md)
+
+## 금융앱 리워드 실습
+
+같은 세 회차를 근거로 시제품 시험을 요청하는 다섯 줄 보고를 작성합니다. [가상 사례로 연습하기](../../examples/reward-conditions-20261207-v1/README.md)

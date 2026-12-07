@@ -32,3 +32,7 @@ description: 제안요청서(RFP)를 발주자 관점에서 작성하거나 수�
 - 필수와 선택을 구분하고 업체 응답과 가격을 같은 조건에서 비교하는 방식을 적용했다. [RFP Writer](https://github.com/mohitagw15856/pm-claude-skills/blob/04a88f1dd531f5afb152eddc67e0370eede6f288/skills/rfp-writer/SKILL.md)
 - 공고, 요구사항, 산출물 문서의 역할을 구분하고 평가와 검수를 연결하는 방식을 적용했다. [공공부문 RFP 작성](https://github.com/douinc/agent-skills/blob/6ac39f2a050ea7f18d0b961b3172eaa3f7eefb3f/skills/public-sector-rfp-authoring/SKILL.md)
 - 원문 요구별 대응표에 입증 자료와 공백을 기록하는 방식을 적용했다. [RFP Responder](https://github.com/alirezarezvani/claude-skills/blob/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/commercial/skills/rfp-responder/SKILL.md)
+
+## 금융앱 리워드 실습
+
+관찰에서 도출한 두 요구를 발주하고, 문자 시안과 증빙이 누락된 업체 응답을 각각 판정합니다. [가상 사례로 연습하기](../../examples/reward-conditions-20261207-v1/rfp.md)
