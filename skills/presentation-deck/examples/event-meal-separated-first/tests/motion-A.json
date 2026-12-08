@@ -1,0 +1,78 @@
+{
+  "before_sha256": "d3279f5046c90c7367865a01d9dfe28d2e377307a5381f2dc6aabd9682c5fca0",
+  "after_sha256": "efe91d0b9d21113a771ff0815f44dc8e423e4672969c384b7efc1c81e71baf0b",
+  "slide": 4,
+  "group": "A_submit_group",
+  "dx_pt": 16.0,
+  "dy_pt": 13.4999,
+  "objects": [
+    {
+      "name": "A_submit_group",
+      "text": null,
+      "dx_pt": 16.0,
+      "dy_pt": 13.4999
+    },
+    {
+      "name": "A_body",
+      "text": "신청자선택해 제출",
+      "dx_pt": 16.0,
+      "dy_pt": 13.4999
+    },
+    {
+      "name": "A_label_submission",
+      "text": "신청서",
+      "dx_pt": 16.0,
+      "dy_pt": 13.4999
+    }
+  ],
+  "connectors": [
+    {
+      "name": "D_to_B_return",
+      "start": {
+        "id": "7",
+        "idx": "2"
+      },
+      "end": {
+        "id": "5",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B_to_D",
+      "start": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "7",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B_to_C",
+      "start": {
+        "id": "5",
+        "idx": "0"
+      },
+      "end": {
+        "id": "6",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "A_to_B",
+      "start": {
+        "id": "4",
+        "idx": "3"
+      },
+      "end": {
+        "id": "5",
+        "idx": "1"
+      },
+      "preserved": true
+    }
+  ]
+}

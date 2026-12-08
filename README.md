@@ -22,7 +22,11 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
-[내 발표 레퍼런스 모음: 아홉 가지 목적에서 고르기](skills/presentation-deck/reference-library/README.md). 승인 요청, 가상 화면 비교, 업무 인계, 품질 검수, 관찰 기록, 세 가지 숫자 보고와 대기자 자리 제안을 PPTX, 미리보기, 가져다 쓸 구성과 함께 정리했습니다. 최신 제작 기준과 이전 배치 참고본의 차이도 표시했습니다.
+[내 발표 레퍼런스 모음: 열 가지 목적에서 고르기](skills/presentation-deck/reference-library/README.md). 승인 요청, 가상 화면 비교, 업무 인계, 품질 검수, 관찰 기록, 세 가지 숫자 보고, 대기자 자리 제안과 복귀선 분리를 PPTX, 미리보기, 가져다 쓸 구성과 함께 정리했습니다. 최신 제작 기준과 이전 배치 참고본의 차이도 표시했습니다.
+
+**복귀선을 분리한 새 에이전트의 첫 제출본.** 고정 커밋 링크만 받은 새 에이전트가 행사 식사 선택표 보고를 만들었습니다. 일반 경로는 좌우와 위쪽, 복귀선은 아래쪽 접점으로 나눴습니다. 검토자가 첫 PPTX를 고치지 않고 별도 사본에서 네 업무를 실제 마우스로 각각 옮겼으며, 저장 후 재열기에서도 역할명, 소속 라벨과 연결 유지 및 선과 글자 겹침 없음을 확인했습니다. 검증 범위는 기록한 네 이동이며 모든 재배치를 보장하지 않습니다. [첫 PPTX 받기](skills/presentation-deck/examples/event-meal-separated-first/report.pptx?raw=1) / [실제 드래그 화면과 검증 기록](skills/presentation-deck/examples/event-meal-separated-first/README.md) / [적용한 디자인 기준](skills/presentation-deck/design-guide.md)
+
+[![행사 식사 선택표 첫 제출본 다섯 장](skills/presentation-deck/examples/event-meal-separated-first/preview.png)](skills/presentation-deck/examples/event-meal-separated-first/preview.png)
 
 **역할명과 라벨이 함께 움직이는 새 주제 첫 제출본**. 새 에이전트에게 고정 커밋 링크 하나만 전달해 교육 대기자 보고를 제작시켰습니다. 네 업무를 각각 이동하고 저장 후 다시 열어 본체, 역할명과 소속 라벨의 동반 이동 및 연결 유지를 확인했습니다. PPTX와 PNG는 검토자가 수정하지 않은 첫 제출본입니다. [첫 PPTX 받기](skills/presentation-deck/examples/training-waitlist-first/report.pptx?raw=1) / [이동 사용법과 검토 기록](skills/presentation-deck/examples/training-waitlist-first/README.md)
 
