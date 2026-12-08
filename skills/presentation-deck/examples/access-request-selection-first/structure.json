@@ -1,0 +1,190 @@
+{
+  "source_name": "candidate-v4.pptx",
+  "sha256": "e285007664dd9ad54ca2c2fa7e779d780dce05ba9d2822c49e8f008e52db937a",
+  "slides": [
+    {
+      "slide": 1,
+      "text": [
+        "출입 신청 안내",
+        ", ",
+        "한 팀 제한 시험 승인안",
+        "가상 실습 ",
+        "/ ",
+        "공개 ",
+        "BRIEF, a6be6b1",
+        "누락 항목과 재확인 위치를 함께 안내",
+        "일반 사무공간의 신규 신청",
+        "긴급 출입과 특수 보안구역 제외"
+      ],
+      "fonts": [
+        "Pretendard"
+      ],
+      "explicit_sizes_pt": [
+        12.0,
+        24.0,
+        30.0,
+        36.0
+      ],
+      "tables": 0,
+      "shadows": 0,
+      "connectors": []
+    },
+    {
+      "slide": 2,
+      "text": [
+        "종료일 보완과 재확인 위치를 함께 안내",
+        "가상 실습 ",
+        "/ ",
+        "공개 ",
+        "BRIEF, a6be6b1",
+        "신규 출입 신청",
+        "신청 기간 종료일",
+        "[",
+        "확인",
+        "]",
+        "보완할 항목",
+        ": ",
+        "종료일",
+        "보완 제출",
+        "제출 후 재확인 위치",
+        "검토 담당자의",
+        "조건 확인"
+      ],
+      "fonts": [
+        "Pretendard"
+      ],
+      "explicit_sizes_pt": [
+        12.0,
+        22.0,
+        24.0,
+        26.0,
+        36.0
+      ],
+      "tables": 0,
+      "shadows": 0,
+      "connectors": []
+    },
+    {
+      "slide": 3,
+      "text": [
+        "보완 뒤에도 같은 조건 확인을 거친다",
+        "가상 실습 ",
+        "/ ",
+        "공개 ",
+        "BRIEF, a6be6b1",
+        "신청 작성",
+        "신청자",
+        "권한 설정",
+        "설정 담당자",
+        "조건 확인",
+        "검토 담당자",
+        "통과",
+        "보완 필요",
+        "내용 보완",
+        "신청자",
+        "보완 제출"
+      ],
+      "fonts": [
+        "Pretendard"
+      ],
+      "explicit_sizes_pt": [
+        12.0,
+        20.0,
+        22.0,
+        36.0
+      ],
+      "tables": 0,
+      "shadows": 0,
+      "connectors": [
+        {
+          "name": "D_to_B_recheck",
+          "start": {
+            "id": "7",
+            "idx": "2"
+          },
+          "end": {
+            "id": "5",
+            "idx": "2"
+          },
+          "geometry": "bentConnector3"
+        },
+        {
+          "name": "B_to_D_missing",
+          "start": {
+            "id": "5",
+            "idx": "3"
+          },
+          "end": {
+            "id": "7",
+            "idx": "1"
+          },
+          "geometry": "straightConnector1"
+        },
+        {
+          "name": "B_to_C_pass",
+          "start": {
+            "id": "5",
+            "idx": "0"
+          },
+          "end": {
+            "id": "6",
+            "idx": "2"
+          },
+          "geometry": "straightConnector1"
+        },
+        {
+          "name": "A_to_B",
+          "start": {
+            "id": "4",
+            "idx": "3"
+          },
+          "end": {
+            "id": "5",
+            "idx": "1"
+          },
+          "geometry": "straightConnector1"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "text": [
+        "어떤 조건에서 확대를 검토할까",
+        "?",
+        "가상 실습 ",
+        "/ ",
+        "공개 ",
+        "BRIEF, a6be6b1",
+        "판정 조건",
+        "결정",
+        "보완 항목 발견과 같은 조건 재확인",
+        ",",
+        "확인 전 권한 미부여를 모두 충족",
+        "확대 검토",
+        "재확인 생략 또는",
+        "잘못된 권한 설정",
+        "보류 후 수정",
+        "실제 효과 미측정 ",
+        "/ ",
+        "비교 기준 ",
+        "[",
+        "확인",
+        "]"
+      ],
+      "fonts": [
+        "Pretendard"
+      ],
+      "explicit_sizes_pt": [
+        12.0,
+        20.0,
+        22.0,
+        36.0
+      ],
+      "tables": 1,
+      "shadows": 0,
+      "connectors": []
+    }
+  ],
+  "notes_count": 4,
+  "macro_project": false
+}

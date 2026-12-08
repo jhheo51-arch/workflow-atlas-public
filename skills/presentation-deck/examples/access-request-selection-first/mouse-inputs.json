@@ -1,0 +1,1339 @@
+[
+  {
+    "test": "v4-A",
+    "target": "Task_A",
+    "dx": 18.4,
+    "dy": -12.0,
+    "moved": true,
+    "failures": [],
+    "deltas": [
+      {
+        "name": "Title",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Source",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_A",
+        "dx": 18.4,
+        "dy": -12.0,
+        "intended": true
+      },
+      {
+        "name": "Task_C",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_B",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_pass",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_missing",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_D",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_resubmit",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      }
+    ],
+    "clearances": [
+      {
+        "a": "Title",
+        "b": "Task_A",
+        "gap_pt": 221.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_B",
+        "gap_pt": 170.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_C",
+        "gap_pt": 48.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_D",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_B",
+        "gap_pt": 107.6,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_C",
+        "gap_pt": 107.6,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_D",
+        "gap_pt": 485.6,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_C",
+        "gap_pt": 42.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_D",
+        "gap_pt": 54.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_C",
+        "b": "Task_D",
+        "gap_pt": 198.0,
+        "required_pt": 24
+      }
+    ],
+    "label_clearance_pixels": [
+      {
+        "label": "B_pass",
+        "minimum_pixel_center_distance_px": 25.0,
+        "glyph_pixels": 160,
+        "line_pixels_in_neighborhood": 509
+      },
+      {
+        "label": "B_missing",
+        "minimum_pixel_center_distance_px": 67.0,
+        "glyph_pixels": 337,
+        "line_pixels_in_neighborhood": 434
+      },
+      {
+        "label": "D_resubmit",
+        "minimum_pixel_center_distance_px": 34.0,
+        "glyph_pixels": 347,
+        "line_pixels_in_neighborhood": 404
+      }
+    ],
+    "purpose_ko": "신청 작성",
+    "zoom_percent": 75,
+    "input": "@oai/sky.click + @oai/sky.drag, 실제 마우스 입력",
+    "selection_click_xy": [
+      463,
+      538
+    ],
+    "drag_start_xy": [
+      480,
+      516
+    ],
+    "drag_end_xy": [
+      498,
+      504
+    ],
+    "coordinate_system": "도구가 반환한 PowerPoint 창 기준 픽셀",
+    "selected_window_image_size": [
+      1536,
+      823
+    ],
+    "selected_object": "Task_A",
+    "selection_retry_count": 0,
+    "wrong_selection_count": 0,
+    "no_movement_count": 0,
+    "title_or_other_task_wrong_movement_count": 0,
+    "save_close_reopen": true,
+    "evidence": {
+      "selection": "ui/mouse-A-selected.png",
+      "after_drag": "ui/mouse-A-after.png",
+      "reopened": "tests/mouse-A.png",
+      "saved_pptx": "tests/mouse-A.pptx",
+      "independent_motion": "tests/motion-A.json"
+    }
+  },
+  {
+    "test": "v4-B",
+    "target": "Task_B",
+    "dx": -18.4,
+    "dy": -8.5,
+    "moved": true,
+    "failures": [],
+    "deltas": [
+      {
+        "name": "Title",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Source",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_A",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_C",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_B",
+        "dx": -18.4,
+        "dy": -8.5,
+        "intended": true
+      },
+      {
+        "name": "B_body",
+        "dx": -18.4,
+        "dy": -8.5,
+        "intended": true
+      },
+      {
+        "name": "B_pass",
+        "dx": -18.4,
+        "dy": -8.5,
+        "intended": true
+      },
+      {
+        "name": "B_missing",
+        "dx": -18.4,
+        "dy": -8.5,
+        "intended": true
+      },
+      {
+        "name": "Task_D",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_resubmit",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      }
+    ],
+    "clearances": [
+      {
+        "a": "Title",
+        "b": "Task_A",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_B",
+        "gap_pt": 161.5,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_C",
+        "gap_pt": 48.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_D",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_B",
+        "gap_pt": 107.6,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_C",
+        "gap_pt": 126.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_D",
+        "gap_pt": 504.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_C",
+        "gap_pt": 33.5,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_D",
+        "gap_pt": 72.4,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_C",
+        "b": "Task_D",
+        "gap_pt": 198.0,
+        "required_pt": 24
+      }
+    ],
+    "label_clearance_pixels": [
+      {
+        "label": "B_pass",
+        "minimum_pixel_center_distance_px": 12.0,
+        "glyph_pixels": 160,
+        "line_pixels_in_neighborhood": 402
+      },
+      {
+        "label": "B_missing",
+        "minimum_pixel_center_distance_px": 69.72,
+        "glyph_pixels": 337,
+        "line_pixels_in_neighborhood": 271
+      },
+      {
+        "label": "D_resubmit",
+        "minimum_pixel_center_distance_px": 34.0,
+        "glyph_pixels": 347,
+        "line_pixels_in_neighborhood": 201
+      }
+    ],
+    "purpose_ko": "조건 확인",
+    "zoom_percent": 75,
+    "input": "@oai/sky.click + @oai/sky.drag, 실제 마우스 입력",
+    "selection_click_xy": [
+      768,
+      578
+    ],
+    "drag_start_xy": [
+      749,
+      566
+    ],
+    "drag_end_xy": [
+      731,
+      554
+    ],
+    "coordinate_system": "도구가 반환한 PowerPoint 창 기준 픽셀",
+    "selected_window_image_size": [
+      1536,
+      823
+    ],
+    "selected_object": "Task_B",
+    "selection_retry_count": 0,
+    "wrong_selection_count": 0,
+    "no_movement_count": 0,
+    "title_or_other_task_wrong_movement_count": 0,
+    "save_close_reopen": true,
+    "evidence": {
+      "selection": "ui/mouse-B-selected.png",
+      "after_drag": "ui/mouse-B-after.png",
+      "reopened": "tests/mouse-B.png",
+      "saved_pptx": "tests/mouse-B.pptx",
+      "independent_motion": "tests/motion-B.json"
+    }
+  },
+  {
+    "test": "v4-C",
+    "target": "Task_C",
+    "dx": 16.0,
+    "dy": -15.0,
+    "moved": true,
+    "failures": [],
+    "deltas": [
+      {
+        "name": "Title",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Source",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_A",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_C",
+        "dx": 16.0,
+        "dy": -15.0,
+        "intended": true
+      },
+      {
+        "name": "Task_B",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_pass",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_missing",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_D",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_resubmit",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      }
+    ],
+    "clearances": [
+      {
+        "a": "Title",
+        "b": "Task_A",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_B",
+        "gap_pt": 170.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_C",
+        "gap_pt": 33.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_D",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_B",
+        "gap_pt": 126.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_C",
+        "gap_pt": 142.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_D",
+        "gap_pt": 504.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_C",
+        "gap_pt": 57.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_D",
+        "gap_pt": 54.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_C",
+        "b": "Task_D",
+        "gap_pt": 182.0,
+        "required_pt": 24
+      }
+    ],
+    "label_clearance_pixels": [
+      {
+        "label": "B_pass",
+        "minimum_pixel_center_distance_px": 15.03,
+        "glyph_pixels": 160,
+        "line_pixels_in_neighborhood": 435
+      },
+      {
+        "label": "B_missing",
+        "minimum_pixel_center_distance_px": 67.0,
+        "glyph_pixels": 337,
+        "line_pixels_in_neighborhood": 434
+      },
+      {
+        "label": "D_resubmit",
+        "minimum_pixel_center_distance_px": 34.0,
+        "glyph_pixels": 347,
+        "line_pixels_in_neighborhood": 404
+      }
+    ],
+    "purpose_ko": "권한 설정",
+    "zoom_percent": 75,
+    "input": "@oai/sky.click + @oai/sky.drag, 실제 마우스 입력",
+    "selection_click_xy": [
+      768,
+      350
+    ],
+    "drag_start_xy": [
+      755,
+      390
+    ],
+    "drag_end_xy": [
+      773,
+      378
+    ],
+    "coordinate_system": "도구가 반환한 PowerPoint 창 기준 픽셀",
+    "selected_window_image_size": [
+      1536,
+      823
+    ],
+    "selected_object": "Task_C",
+    "selection_retry_count": 0,
+    "wrong_selection_count": 0,
+    "no_movement_count": 0,
+    "title_or_other_task_wrong_movement_count": 0,
+    "save_close_reopen": true,
+    "evidence": {
+      "selection": "ui/mouse-C-selected.png",
+      "after_drag": "ui/mouse-C-after.png",
+      "reopened": "tests/mouse-C.png",
+      "saved_pptx": "tests/mouse-C.pptx",
+      "independent_motion": "tests/motion-C.json"
+    }
+  },
+  {
+    "test": "v4-D",
+    "target": "Task_D",
+    "dx": 18.4,
+    "dy": 12.8,
+    "moved": true,
+    "failures": [],
+    "deltas": [
+      {
+        "name": "Title",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Source",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_A",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_C",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_B",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_pass",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_missing",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_D",
+        "dx": 18.4,
+        "dy": 12.8,
+        "intended": true
+      },
+      {
+        "name": "D_body",
+        "dx": 18.4,
+        "dy": 12.8,
+        "intended": true
+      },
+      {
+        "name": "D_resubmit",
+        "dx": 18.4,
+        "dy": 12.8,
+        "intended": true
+      }
+    ],
+    "clearances": [
+      {
+        "a": "Title",
+        "b": "Task_A",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_B",
+        "gap_pt": 170.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_C",
+        "gap_pt": 48.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_D",
+        "gap_pt": 245.8,
+        "required_pt": 30
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_B",
+        "gap_pt": 126.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_C",
+        "gap_pt": 126.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_D",
+        "gap_pt": 522.4,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_C",
+        "gap_pt": 42.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_D",
+        "gap_pt": 72.4,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_C",
+        "b": "Task_D",
+        "gap_pt": 216.4,
+        "required_pt": 24
+      }
+    ],
+    "label_clearance_pixels": [
+      {
+        "label": "B_pass",
+        "minimum_pixel_center_distance_px": 25.0,
+        "glyph_pixels": 160,
+        "line_pixels_in_neighborhood": 509
+      },
+      {
+        "label": "B_missing",
+        "minimum_pixel_center_distance_px": 70.71,
+        "glyph_pixels": 337,
+        "line_pixels_in_neighborhood": 274
+      },
+      {
+        "label": "D_resubmit",
+        "minimum_pixel_center_distance_px": 33.0,
+        "glyph_pixels": 347,
+        "line_pixels_in_neighborhood": 203
+      }
+    ],
+    "purpose_ko": "내용 보완",
+    "zoom_percent": 75,
+    "input": "@oai/sky.click + @oai/sky.drag, 실제 마우스 입력",
+    "selection_click_xy": [
+      1146,
+      536
+    ],
+    "drag_start_xy": [
+      1320,
+      570
+    ],
+    "drag_end_xy": [
+      1338,
+      582
+    ],
+    "coordinate_system": "도구가 반환한 PowerPoint 창 기준 픽셀",
+    "selected_window_image_size": [
+      1536,
+      823
+    ],
+    "selected_object": "Task_D",
+    "selection_retry_count": 0,
+    "wrong_selection_count": 0,
+    "no_movement_count": 0,
+    "title_or_other_task_wrong_movement_count": 0,
+    "save_close_reopen": true,
+    "evidence": {
+      "selection": "ui/mouse-D-selected.png",
+      "after_drag": "ui/mouse-D-after.png",
+      "reopened": "tests/mouse-D.png",
+      "saved_pptx": "tests/mouse-D.pptx",
+      "independent_motion": "tests/motion-D.json"
+    }
+  },
+  {
+    "test": "v4-C-title-edge",
+    "target": "Task_C",
+    "dx": -12.0,
+    "dy": -15.0,
+    "moved": true,
+    "failures": [],
+    "deltas": [
+      {
+        "name": "Title",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Source",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_A",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_C",
+        "dx": -12.0,
+        "dy": -15.0,
+        "intended": true
+      },
+      {
+        "name": "Task_B",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_pass",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_missing",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_D",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_resubmit",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      }
+    ],
+    "clearances": [
+      {
+        "a": "Title",
+        "b": "Task_A",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_B",
+        "gap_pt": 170.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_C",
+        "gap_pt": 33.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_D",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_B",
+        "gap_pt": 126.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_C",
+        "gap_pt": 120.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_D",
+        "gap_pt": 504.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_C",
+        "gap_pt": 57.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_D",
+        "gap_pt": 54.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_C",
+        "b": "Task_D",
+        "gap_pt": 210.0,
+        "required_pt": 24
+      }
+    ],
+    "label_clearance_pixels": [
+      {
+        "label": "B_pass",
+        "minimum_pixel_center_distance_px": 30.07,
+        "glyph_pixels": 160,
+        "line_pixels_in_neighborhood": 445
+      },
+      {
+        "label": "B_missing",
+        "minimum_pixel_center_distance_px": 67.0,
+        "glyph_pixels": 337,
+        "line_pixels_in_neighborhood": 434
+      },
+      {
+        "label": "D_resubmit",
+        "minimum_pixel_center_distance_px": 34.0,
+        "glyph_pixels": 347,
+        "line_pixels_in_neighborhood": 404
+      }
+    ],
+    "purpose_ko": "권한 설정의 제목 쪽 경계",
+    "zoom_percent": 75,
+    "input": "@oai/sky.click + @oai/sky.drag, 실제 마우스 입력",
+    "selection_click_xy": [
+      768,
+      350
+    ],
+    "drag_start_xy": [
+      790,
+      331
+    ],
+    "drag_end_xy": [
+      778,
+      319
+    ],
+    "coordinate_system": "도구가 반환한 PowerPoint 창 기준 픽셀",
+    "selected_window_image_size": [
+      1536,
+      823
+    ],
+    "selected_object": "Task_C",
+    "selection_retry_count": 0,
+    "wrong_selection_count": 0,
+    "no_movement_count": 0,
+    "title_or_other_task_wrong_movement_count": 0,
+    "save_close_reopen": true,
+    "evidence": {
+      "selection": "ui/mouse-C-title-edge-selected.png",
+      "after_drag": "ui/mouse-C-title-edge-after.png",
+      "reopened": "tests/mouse-C-title-edge.png",
+      "saved_pptx": "tests/mouse-C-title-edge.pptx",
+      "independent_motion": "tests/motion-C-title-edge.json"
+    }
+  },
+  {
+    "test": "v4-B-near",
+    "target": "Task_B",
+    "dx": 24.0,
+    "dy": 12.0,
+    "moved": true,
+    "failures": [],
+    "deltas": [
+      {
+        "name": "Title",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Source",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_A",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_C",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_B",
+        "dx": 24.0,
+        "dy": 12.0,
+        "intended": true
+      },
+      {
+        "name": "B_body",
+        "dx": 24.0,
+        "dy": 12.0,
+        "intended": true
+      },
+      {
+        "name": "B_pass",
+        "dx": 24.0,
+        "dy": 12.0,
+        "intended": true
+      },
+      {
+        "name": "B_missing",
+        "dx": 24.0,
+        "dy": 12.0,
+        "intended": true
+      },
+      {
+        "name": "Task_D",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "D_resubmit",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      }
+    ],
+    "clearances": [
+      {
+        "a": "Title",
+        "b": "Task_A",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_B",
+        "gap_pt": 182.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_C",
+        "gap_pt": 48.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_D",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_B",
+        "gap_pt": 150.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_C",
+        "gap_pt": 126.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_D",
+        "gap_pt": 504.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_C",
+        "gap_pt": 54.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_D",
+        "gap_pt": 30.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_C",
+        "b": "Task_D",
+        "gap_pt": 198.0,
+        "required_pt": 24
+      }
+    ],
+    "label_clearance_pixels": [
+      {
+        "label": "B_pass",
+        "minimum_pixel_center_distance_px": 35.17,
+        "glyph_pixels": 160,
+        "line_pixels_in_neighborhood": 443
+      },
+      {
+        "label": "B_missing",
+        "minimum_pixel_center_distance_px": 60.03,
+        "glyph_pixels": 337,
+        "line_pixels_in_neighborhood": 269
+      },
+      {
+        "label": "D_resubmit",
+        "minimum_pixel_center_distance_px": 17.0,
+        "glyph_pixels": 347,
+        "line_pixels_in_neighborhood": 436
+      }
+    ],
+    "purpose_ko": "조건 확인을 내용 보완 쪽으로",
+    "zoom_percent": 75,
+    "input": "@oai/sky.click + @oai/sky.drag, 실제 마우스 입력",
+    "selection_click_xy": [
+      768,
+      578
+    ],
+    "drag_start_xy": [
+      749,
+      566
+    ],
+    "drag_end_xy": [
+      773,
+      578
+    ],
+    "coordinate_system": "도구가 반환한 PowerPoint 창 기준 픽셀",
+    "selected_window_image_size": [
+      1536,
+      823
+    ],
+    "selected_object": "Task_B",
+    "selection_retry_count": 0,
+    "wrong_selection_count": 0,
+    "no_movement_count": 0,
+    "title_or_other_task_wrong_movement_count": 0,
+    "save_close_reopen": true,
+    "evidence": {
+      "selection": "ui/mouse-B-near-selected.png",
+      "after_drag": "ui/mouse-B-near-after.png",
+      "reopened": "tests/mouse-B-near.png",
+      "saved_pptx": "tests/mouse-B-near.pptx",
+      "independent_motion": "tests/motion-B-near.json"
+    }
+  },
+  {
+    "test": "v4-D-near",
+    "target": "Task_D",
+    "dx": -24.0,
+    "dy": 12.8,
+    "moved": true,
+    "failures": [],
+    "deltas": [
+      {
+        "name": "Title",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Source",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_A",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_C",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_B",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_body",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_pass",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "B_missing",
+        "dx": 0.0,
+        "dy": 0.0,
+        "intended": false
+      },
+      {
+        "name": "Task_D",
+        "dx": -24.0,
+        "dy": 12.8,
+        "intended": true
+      },
+      {
+        "name": "D_body",
+        "dx": -24.0,
+        "dy": 12.8,
+        "intended": true
+      },
+      {
+        "name": "D_resubmit",
+        "dx": -24.0,
+        "dy": 12.8,
+        "intended": true
+      }
+    ],
+    "clearances": [
+      {
+        "a": "Title",
+        "b": "Task_A",
+        "gap_pt": 233.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_B",
+        "gap_pt": 170.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_C",
+        "gap_pt": 48.0,
+        "required_pt": 30
+      },
+      {
+        "a": "Title",
+        "b": "Task_D",
+        "gap_pt": 245.8,
+        "required_pt": 30
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_B",
+        "gap_pt": 126.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_C",
+        "gap_pt": 126.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_A",
+        "b": "Task_D",
+        "gap_pt": 480.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_C",
+        "gap_pt": 42.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_B",
+        "b": "Task_D",
+        "gap_pt": 30.0,
+        "required_pt": 24
+      },
+      {
+        "a": "Task_C",
+        "b": "Task_D",
+        "gap_pt": 174.0,
+        "required_pt": 24
+      }
+    ],
+    "label_clearance_pixels": [
+      {
+        "label": "B_pass",
+        "minimum_pixel_center_distance_px": 25.0,
+        "glyph_pixels": 160,
+        "line_pixels_in_neighborhood": 509
+      },
+      {
+        "label": "B_missing",
+        "minimum_pixel_center_distance_px": 71.34,
+        "glyph_pixels": 337,
+        "line_pixels_in_neighborhood": 269
+      },
+      {
+        "label": "D_resubmit",
+        "minimum_pixel_center_distance_px": 33.0,
+        "glyph_pixels": 347,
+        "line_pixels_in_neighborhood": 226
+      }
+    ],
+    "purpose_ko": "내용 보완을 조건 확인 쪽으로",
+    "zoom_percent": 75,
+    "input": "@oai/sky.click + @oai/sky.drag, 실제 마우스 입력",
+    "selection_click_xy": [
+      1146,
+      536
+    ],
+    "drag_start_xy": [
+      1320,
+      570
+    ],
+    "drag_end_xy": [
+      1296,
+      582
+    ],
+    "coordinate_system": "도구가 반환한 PowerPoint 창 기준 픽셀",
+    "selected_window_image_size": [
+      1536,
+      823
+    ],
+    "selected_object": "Task_D",
+    "selection_retry_count": 0,
+    "wrong_selection_count": 0,
+    "no_movement_count": 0,
+    "title_or_other_task_wrong_movement_count": 0,
+    "save_close_reopen": true,
+    "evidence": {
+      "selection": "ui/mouse-D-near-selected.png",
+      "after_drag": "ui/mouse-D-near-after.png",
+      "reopened": "tests/mouse-D-near.png",
+      "saved_pptx": "tests/mouse-D-near.pptx",
+      "independent_motion": "tests/motion-D-near.json"
+    }
+  }
+]

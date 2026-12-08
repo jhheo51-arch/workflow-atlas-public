@@ -1,0 +1,602 @@
+{
+  "1": [
+    {
+      "id": "2",
+      "name": "Title",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 35.0,
+      "w_pt": 864.0,
+      "h_pt": 62.0,
+      "text": "출입 신청 안내, 한 팀 제한 시험 승인안",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        36.0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Source",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 506.0,
+      "w_pt": 800.0,
+      "h_pt": 20.0,
+      "text": "가상 실습 / 공개 BRIEF, a6be6b1",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        12.0
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Proposal",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 190.0,
+      "w_pt": 850.0,
+      "h_pt": 65.0,
+      "text": "누락 항목과 재확인 위치를 함께 안내",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        30.0
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Scope",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 292.0,
+      "w_pt": 840.0,
+      "h_pt": 42.0,
+      "text": "일반 사무공간의 신규 신청",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        24.0
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Exclusions",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 351.0,
+      "w_pt": 840.0,
+      "h_pt": 42.0,
+      "text": "긴급 출입과 특수 보안구역 제외",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        24.0
+      ]
+    }
+  ],
+  "2": [
+    {
+      "id": "2",
+      "name": "Title",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 35.0,
+      "w_pt": 864.0,
+      "h_pt": 62.0,
+      "text": "종료일 보완과 재확인 위치를 함께 안내",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        36.0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Source",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 506.0,
+      "w_pt": 800.0,
+      "h_pt": 20.0,
+      "text": "가상 실습 / 공개 BRIEF, a6be6b1",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        12.0
+      ]
+    },
+    {
+      "id": "4",
+      "name": "MockScreen",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 142.0,
+      "w_pt": 535.0,
+      "h_pt": 330.0,
+      "text": "",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "5",
+      "name": "MockHeading",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 72.0,
+      "y_pt": 160.0,
+      "w_pt": 450.0,
+      "h_pt": 40.0,
+      "text": "신규 출입 신청",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        24.0
+      ]
+    },
+    {
+      "id": "6",
+      "name": "EndDateLabel",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 72.0,
+      "y_pt": 220.0,
+      "w_pt": 360.0,
+      "h_pt": 40.0,
+      "text": "신청 기간 종료일",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "7",
+      "name": "EndDateField",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 72.0,
+      "y_pt": 266.0,
+      "w_pt": 480.0,
+      "h_pt": 52.0,
+      "text": "[확인]",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        24.0
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Missing",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 72.0,
+      "y_pt": 337.0,
+      "w_pt": 470.0,
+      "h_pt": 38.0,
+      "text": "보완할 항목: 종료일",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "9",
+      "name": "SubmitButton",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 72.0,
+      "y_pt": 397.0,
+      "w_pt": 210.0,
+      "h_pt": 52.0,
+      "text": "보완 제출",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "10",
+      "name": "ReviewLabel",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 630.0,
+      "y_pt": 230.0,
+      "w_pt": 280.0,
+      "h_pt": 42.0,
+      "text": "제출 후 재확인 위치",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "11",
+      "name": "ReviewPlace",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 630.0,
+      "y_pt": 285.0,
+      "w_pt": 280.0,
+      "h_pt": 80.0,
+      "text": "검토 담당자의조건 확인",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        26.0
+      ]
+    }
+  ],
+  "3": [
+    {
+      "id": "14",
+      "name": "D_to_B_recheck",
+      "type": "cxnSp",
+      "parents": [],
+      "connector_rotation_degrees": 90.0,
+      "connector_bounds_are_pre_rotation": true,
+      "x_pt": 639.0,
+      "y_pt": 239.0,
+      "w_pt": 12.0,
+      "h_pt": 354.0,
+      "text": "",
+      "fonts": [],
+      "sizes_pt": [],
+      "start": {
+        "id": "7",
+        "idx": "2"
+      },
+      "end": {
+        "id": "5",
+        "idx": "2"
+      }
+    },
+    {
+      "id": "13",
+      "name": "B_to_D_missing",
+      "type": "cxnSp",
+      "parents": [],
+      "x_pt": 558.0,
+      "y_pt": 370.0,
+      "w_pt": 174.0,
+      "h_pt": 12.0,
+      "text": "",
+      "fonts": [],
+      "sizes_pt": [],
+      "start": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "7",
+        "idx": "1"
+      }
+    },
+    {
+      "id": "12",
+      "name": "B_to_C_pass",
+      "type": "cxnSp",
+      "parents": [],
+      "x_pt": 444.0,
+      "y_pt": 225.0,
+      "w_pt": 24.0,
+      "h_pt": 117.0,
+      "text": "",
+      "fonts": [],
+      "sizes_pt": [],
+      "start": {
+        "id": "5",
+        "idx": "0"
+      },
+      "end": {
+        "id": "6",
+        "idx": "2"
+      }
+    },
+    {
+      "id": "11",
+      "name": "A_to_B",
+      "type": "cxnSp",
+      "parents": [],
+      "x_pt": 228.0,
+      "y_pt": 370.0,
+      "w_pt": 150.0,
+      "h_pt": 12.0,
+      "text": "",
+      "fonts": [],
+      "sizes_pt": [],
+      "start": {
+        "id": "4",
+        "idx": "3"
+      },
+      "end": {
+        "id": "5",
+        "idx": "1"
+      }
+    },
+    {
+      "id": "2",
+      "name": "Title",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 35.0,
+      "w_pt": 864.0,
+      "h_pt": 62.0,
+      "text": "보완 뒤에도 같은 조건 확인을 거친다",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        36.0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Source",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 506.0,
+      "w_pt": 800.0,
+      "h_pt": 20.0,
+      "text": "가상 실습 / 공개 BRIEF, a6be6b1",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        12.0
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Task_A",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 330.0,
+      "w_pt": 180.0,
+      "h_pt": 80.0,
+      "text": "신청 작성신청자",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Task_C",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 354.0,
+      "y_pt": 145.0,
+      "w_pt": 180.0,
+      "h_pt": 80.0,
+      "text": "권한 설정설정 담당자",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Task_B",
+      "type": "grpSp",
+      "parents": [],
+      "x_pt": 378.0,
+      "y_pt": 279.0,
+      "w_pt": 324.0,
+      "h_pt": 143.0
+    },
+    {
+      "id": "5",
+      "name": "B_body",
+      "type": "sp",
+      "parents": [
+        "Task_B"
+      ],
+      "x_pt": 378.0,
+      "y_pt": 342.0,
+      "w_pt": 180.0,
+      "h_pt": 80.0,
+      "text": "조건 확인검토 담당자",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "8",
+      "name": "B_pass",
+      "type": "sp",
+      "parents": [
+        "Task_B"
+      ],
+      "x_pt": 484.0,
+      "y_pt": 279.0,
+      "w_pt": 75.0,
+      "h_pt": 32.0,
+      "text": "통과",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "9",
+      "name": "B_missing",
+      "type": "sp",
+      "parents": [
+        "Task_B"
+      ],
+      "x_pt": 582.0,
+      "y_pt": 308.0,
+      "w_pt": 120.0,
+      "h_pt": 32.0,
+      "text": "보완 필요",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Task_D",
+      "type": "grpSp",
+      "parents": [],
+      "x_pt": 732.0,
+      "y_pt": 330.0,
+      "w_pt": 180.0,
+      "h_pt": 148.0
+    },
+    {
+      "id": "7",
+      "name": "D_body",
+      "type": "sp",
+      "parents": [
+        "Task_D"
+      ],
+      "x_pt": 732.0,
+      "y_pt": 330.0,
+      "w_pt": 180.0,
+      "h_pt": 80.0,
+      "text": "내용 보완신청자",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "10",
+      "name": "D_resubmit",
+      "type": "sp",
+      "parents": [
+        "Task_D"
+      ],
+      "x_pt": 748.0,
+      "y_pt": 446.0,
+      "w_pt": 135.0,
+      "h_pt": 32.0,
+      "text": "보완 제출",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    }
+  ],
+  "4": [
+    {
+      "id": "2",
+      "name": "Title",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 35.0,
+      "w_pt": 864.0,
+      "h_pt": 62.0,
+      "text": "어떤 조건에서 확대를 검토할까?",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        36.0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Source",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 506.0,
+      "w_pt": 800.0,
+      "h_pt": 20.0,
+      "text": "가상 실습 / 공개 BRIEF, a6be6b1",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        12.0
+      ]
+    },
+    {
+      "id": "4",
+      "name": "DecisionTable",
+      "type": "graphicFrame",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 151.0,
+      "w_pt": 864.0,
+      "h_pt": 282.0,
+      "text": "판정 조건결정보완 항목 발견과 같은 조건 재확인,확인 전 권한 미부여를 모두 충족확대 검토재확인 생략 또는잘못된 권한 설정보류 후 수정",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Limit",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 456.0,
+      "w_pt": 864.0,
+      "h_pt": 35.0,
+      "text": "실제 효과 미측정 / 비교 기준 [확인]",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    }
+  ]
+}

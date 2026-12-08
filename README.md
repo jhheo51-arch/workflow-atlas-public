@@ -16,7 +16,7 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 디자인 기준
 
-[선택 경계와 오선택 방지 기준](skills/presentation-deck/references/selection-clearance.md)을 추가했습니다. 제목 상자와 라벨을 포함한 업무 그룹 사이의 편집 여백을 검사하고 실제 드래그에서 오선택과 재시도를 별도로 기록합니다. [출입 권한 신청 재실습](skills/presentation-deck/practice/access-request/BRIEF.md)으로 확인할 수 있습니다. 기준 보완과 새 결과물의 실제 통과는 구분합니다.
+[선택 경계와 오선택 방지 기준](skills/presentation-deck/references/selection-clearance.md)을 추가했습니다. 제목 상자와 라벨을 포함한 업무 그룹 사이의 편집 여백을 검사하고 실제 드래그에서 오선택과 재시도를 별도로 기록합니다. [출입 권한 신청 재실습](skills/presentation-deck/practice/access-request/BRIEF.md)과 [첫 제출본의 실제 검증 결과](skills/presentation-deck/examples/access-request-selection-first/README.md)를 함께 확인할 수 있습니다.
 
 [공통 제작 기준과 12개 기업 선택표](skills/presentation-deck/design-guide.md) / [기업별 문서 폴더](skills/presentation-deck/design.md/) / [2026-12-08 검증 결과](skills/presentation-deck/design-audit-20261208.md)
 
@@ -24,7 +24,11 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
-[내 발표 레퍼런스 모음: 열한 가지 목적에서 고르기](skills/presentation-deck/reference-library/README.md). 승인 요청, 가상 화면 비교, 업무 인계, 품질 검수, 관찰 기록, 세 가지 숫자 보고, 대기자 자리 제안, 복귀선 분리와 텍스트 상자 검증을 PPTX, 미리보기, 가져다 쓸 구성과 함께 정리했습니다. 최신 제작 기준과 이전 배치 참고본의 차이도 표시했습니다.
+**선택 여백과 실제 드래그를 확인한 첫 제출본.** 새 에이전트가 공개 커밋만 보고 만든 가상 출입 신청 보고입니다. 사용자가 선택한 검증 완료 후보를 검토자가 수정하지 않고 보존했습니다. 글자 32개, 초기 선택 간격 10개 쌍과 실제 드래그 7회를 확인했습니다. 최종 후보의 오선택과 무이동은 0회이며 제출 전 실패 이력은 별도로 공개합니다. [첫 PPTX 받기](skills/presentation-deck/examples/access-request-selection-first/report.pptx?raw=1) / [시험별 화면과 검증 기록](skills/presentation-deck/examples/access-request-selection-first/README.md)
+
+[![출입 신청 보고 첫 제출본 네 장](skills/presentation-deck/examples/access-request-selection-first/preview.png)](skills/presentation-deck/examples/access-request-selection-first/preview.png)
+
+[내 발표 레퍼런스 모음: 열두 가지 목적에서 고르기](skills/presentation-deck/reference-library/README.md). 승인 요청, 가상 화면 비교, 업무 인계, 품질 검수, 관찰 기록, 세 가지 숫자 보고, 대기자 자리 제안, 복귀선 분리, 텍스트 상자와 선택 여백 검증을 PPTX, 미리보기, 가져다 쓸 구성과 함께 정리했습니다. 최신 제작 기준과 이전 배치 참고본의 차이도 표시했습니다.
 
 **텍스트 상자 높이까지 검사한 새 첫 제출본.** 새 에이전트가 보완 커밋 링크로 택배 수령 보고를 다시 제작했습니다. 검토자가 고치지 않은 첫 PPTX에서 글자 영역과 여백 검사 39개가 모두 통과했습니다. 원본 네 장과 실제 드래그 후 다섯 사본의 재열기 화면에서 잘림 및 선 겹침을 확인했습니다. 역할명과 소속 라벨, 연결 대상도 유지됐습니다. [첫 PPTX 받기](skills/presentation-deck/examples/parcel-receipt-text-fit-first/report.pptx?raw=1) / [검증 기록과 이전 높이 부족 사례](skills/presentation-deck/examples/parcel-receipt-text-fit-first/README.md) / [글자 높이 기준과 검사 도구](skills/presentation-deck/references/text-fit.md)
 

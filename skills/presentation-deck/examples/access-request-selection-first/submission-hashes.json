@@ -1,0 +1,14 @@
+{
+  "source_commit": "a6be6b14e66cf674258bf85cfae6867f4c7f26ab",
+  "selection": "User chose fully tested candidate-v4; unfinished candidate-v5 excluded.",
+  "files": {
+    "report.pptx": {
+      "sha256": "e285007664dd9ad54ca2c2fa7e779d780dce05ba9d2822c49e8f008e52db937a",
+      "bytes": 58281
+    },
+    "preview.png": {
+      "sha256": "abaa0f8308b8c453db3fe0d4d4cee57457c0a74699efe515ef3b7f391da686f6",
+      "bytes": 172762
+    }
+  }
+}

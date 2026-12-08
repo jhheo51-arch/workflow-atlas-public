@@ -1,0 +1,84 @@
+{
+  "before_sha256": "e285007664dd9ad54ca2c2fa7e779d780dce05ba9d2822c49e8f008e52db937a",
+  "after_sha256": "01badf47d8d40b1f01c264768ef20e1448ebe21e682122d4cc64732679b9fec7",
+  "slide": 3,
+  "group": "Task_B",
+  "dx_pt": -18.4,
+  "dy_pt": -8.5,
+  "objects": [
+    {
+      "name": "Task_B",
+      "text": null,
+      "dx_pt": -18.4,
+      "dy_pt": -8.5
+    },
+    {
+      "name": "B_body",
+      "text": "조건 확인검토 담당자",
+      "dx_pt": -18.4,
+      "dy_pt": -8.5
+    },
+    {
+      "name": "B_pass",
+      "text": "통과",
+      "dx_pt": -18.4,
+      "dy_pt": -8.5
+    },
+    {
+      "name": "B_missing",
+      "text": "보완 필요",
+      "dx_pt": -18.4,
+      "dy_pt": -8.5
+    }
+  ],
+  "connectors": [
+    {
+      "name": "D_to_B_recheck",
+      "start": {
+        "id": "7",
+        "idx": "2"
+      },
+      "end": {
+        "id": "5",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B_to_D_missing",
+      "start": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "7",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B_to_C_pass",
+      "start": {
+        "id": "5",
+        "idx": "0"
+      },
+      "end": {
+        "id": "6",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "A_to_B",
+      "start": {
+        "id": "4",
+        "idx": "3"
+      },
+      "end": {
+        "id": "5",
+        "idx": "1"
+      },
+      "preserved": true
+    }
+  ]
+}

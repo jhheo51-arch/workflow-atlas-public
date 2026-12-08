@@ -1,0 +1,78 @@
+{
+  "before_sha256": "e285007664dd9ad54ca2c2fa7e779d780dce05ba9d2822c49e8f008e52db937a",
+  "after_sha256": "7b9055c128babb2ffc6fe7880f38265b5afd16df22df5090cbad66bca1f319b9",
+  "slide": 3,
+  "group": "Task_D",
+  "dx_pt": -24.0,
+  "dy_pt": 12.8,
+  "objects": [
+    {
+      "name": "Task_D",
+      "text": null,
+      "dx_pt": -24.0,
+      "dy_pt": 12.8
+    },
+    {
+      "name": "D_body",
+      "text": "내용 보완신청자",
+      "dx_pt": -24.0,
+      "dy_pt": 12.8
+    },
+    {
+      "name": "D_resubmit",
+      "text": "보완 제출",
+      "dx_pt": -24.0,
+      "dy_pt": 12.8
+    }
+  ],
+  "connectors": [
+    {
+      "name": "D_to_B_recheck",
+      "start": {
+        "id": "7",
+        "idx": "2"
+      },
+      "end": {
+        "id": "5",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B_to_D_missing",
+      "start": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "7",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B_to_C_pass",
+      "start": {
+        "id": "5",
+        "idx": "0"
+      },
+      "end": {
+        "id": "6",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "A_to_B",
+      "start": {
+        "id": "4",
+        "idx": "3"
+      },
+      "end": {
+        "id": "5",
+        "idx": "1"
+      },
+      "preserved": true
+    }
+  ]
+}

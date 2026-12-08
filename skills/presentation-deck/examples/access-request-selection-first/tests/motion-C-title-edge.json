@@ -1,0 +1,66 @@
+{
+  "before_sha256": "e285007664dd9ad54ca2c2fa7e779d780dce05ba9d2822c49e8f008e52db937a",
+  "after_sha256": "48509ad17d305d734813243e0b12a34981cee9dfc6d1cb67fbeca98aab00f08d",
+  "slide": 3,
+  "group": "Task_C",
+  "dx_pt": -12.0,
+  "dy_pt": -15.0,
+  "objects": [
+    {
+      "name": "Task_C",
+      "text": "권한 설정설정 담당자",
+      "dx_pt": -12.0,
+      "dy_pt": -15.0
+    }
+  ],
+  "connectors": [
+    {
+      "name": "D_to_B_recheck",
+      "start": {
+        "id": "7",
+        "idx": "2"
+      },
+      "end": {
+        "id": "5",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B_to_D_missing",
+      "start": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "7",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B_to_C_pass",
+      "start": {
+        "id": "5",
+        "idx": "0"
+      },
+      "end": {
+        "id": "6",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "A_to_B",
+      "start": {
+        "id": "4",
+        "idx": "3"
+      },
+      "end": {
+        "id": "5",
+        "idx": "1"
+      },
+      "preserved": true
+    }
+  ]
+}
