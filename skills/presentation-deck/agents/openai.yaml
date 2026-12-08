@@ -1,0 +1,4 @@
+interface:
+  display_name: "발표용 PowerPoint 만들기"
+  short_description: "원자료로 발표 흐름을 잡고 편집 가능한 한국어 PPTX를 검수합니다"
+  default_prompt: "$presentation-deck 스킬로 이 자료를 발표용 PPTX로 만들고, 발표자 노트와 모든 장의 화면을 확인해 주세요."

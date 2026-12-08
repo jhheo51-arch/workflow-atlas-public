@@ -1,6 +1,6 @@
 # Workflow Atlas 공개판
 
-Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니다. 업무 범위 정리, 결과 검증, 의사결정 보고와 제안요청서 작성에 쓰는 스킬을 담았습니다.
+Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니다. 업무 범위 정리, 결과 검증, 의사결정 보고, 제안요청서 작성과 발표자료 제작에 쓰는 스킬을 담았습니다.
 
 | 스킬 | 언제 쓰나 | 남기는 결과 |
 | --- | --- | --- |
@@ -8,10 +8,19 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 | [결과 전달 전 검증](skills/check-the-delivery/SKILL.md) | 수정본이나 시제품을 전달하기 직전 | 확인한 동작, 확인 환경, 남은 제한 |
 | [1페이지 핵심 보고](skills/one-page-brief/SKILL.md) | 검증 결과를 한 장으로 보고하고 결정이 필요할 때 | 결론, 근거, 적용 범위와 다음 판단 조건 |
 | [RFP 작성과 대응](skills/rfp/SKILL.md) | 제안요청서를 작성하거나 접수한 요청에 대응할 때 | 요구사항과 증빙, 평가 및 검수표, [OptiMesh 가상 예시](skills/rfp/examples/optimesh-rfp-20261126-v1.md) |
+| [발표자료 제작](skills/presentation-deck/SKILL.md) | 관찰 기록이나 보고서를 발표로 옮길 때 | 편집 가능한 PPTX와 발표자 노트 |
 
 [금융앱 리워드 실습](examples/reward-conditions-20261207-v1/README.md)에서 가상 관찰을 읽고, 범위 정리, 한 장 보고, 결과 검증, 모의 발주와 응답 검토까지 진행하세요.
 
 실습 도중 RFP 대응표가 5열로 보이면 이전 양식입니다. [같은 버전의 자료로 실습하기](https://github.com/jhheo51-arch/workflow-atlas-public/blob/fb9de5bb11d9c61fa745c4b7672b47e767c452d6/examples/reward-conditions-20261207-v1/README.md)를 열어 이어가세요.
+
+## 발표자료 예시
+
+금융앱 기획자가 팀장에게 시제품 비교 시험을 요청하는 3분 발표입니다. 가상 이용자 한 명의 관찰 세 건을 네 장에 담았습니다. 아래 이미지를 누르면 크게 볼 수 있습니다.
+
+[![지급 시점 안내 시험을 요청하는 발표 네 장. 승인 요청, 회차별 관찰, 대안 비교, 시험 과제 순서입니다.](skills/presentation-deck/examples/preview.png)](skills/presentation-deck/examples/preview.png)
+
+[편집 가능한 PPTX 다운로드](skills/presentation-deck/examples/reward-brief-20261208-v1.pptx?raw=1) | [제작 전에 읽는 디자인 기준](skills/presentation-deck/design.md) | [스킬 사용법과 호출 예시](skills/presentation-deck/SKILL.md)
 
 ## 사용 방법
 
