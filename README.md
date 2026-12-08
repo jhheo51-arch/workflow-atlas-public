@@ -18,6 +18,8 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 발표 기본 서체는 **Pretendard**입니다. 색상과 배치뿐 아니라 줄간격, 도형 내부 여백, 표 행 높이와 서체 대체까지 공통 기준을 적용합니다. [공통 제작 기준](skills/presentation-deck/design-guide.md) / [디자인 기준의 비판 검토](skills/presentation-deck/design-review-20261208.md)
 
+**새 에이전트의 첫 전달본**. 가상의 공용 장비 반납 상태 시범 운영을 제안하는 네 장 보고입니다. 공개 커밋 f8e2995와 제작 과제만 읽고 Pretendard, 제목 36pt, 본문과 표 22pt 이상을 적용했습니다. 검토자가 편집하지 않은 파일입니다. [PPTX 받기](skills/presentation-deck/examples/equipment-return/report.pptx?raw=1) / [전체 미리보기](skills/presentation-deck/examples/equipment-return/preview.png) / [검토 결과](skills/presentation-deck/design-review-20261208.md#f8e2995-독립-실습-결과)
+
 **새 기준 적용 예시**. 검수 기록을 한 장으로 전달하는 업무 제안입니다. 제목 36pt, 본문과 표 22pt 이상, Pretendard로 통일했습니다. 공개 커밋만 받은 에이전트의 독립 초안을 검토한 뒤 서체와 문장, 여백을 다듬었습니다. [발표 PPTX](skills/presentation-deck/examples/review-record/report.pptx?raw=1) / [전체 미리보기](skills/presentation-deck/examples/review-record/preview.png)
 
 ### 같은 3분 보고를 세 가지 디자인으로 보기
