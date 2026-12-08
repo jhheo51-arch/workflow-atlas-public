@@ -22,6 +22,10 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
+**보완한 디자인 기준의 새 주제 첫 결과물**. 이전 대화가 없는 새 에이전트에게 고정 과제 링크 하나만 전달해 회의실 예약 보고를 만들었습니다. Pretendard, 큰 글자와 여백, 시간 비교와 재확인 복귀 경로를 확인했습니다. 표지와 마지막 장 문장은 더 줄일 수 있고 복귀선은 배치 변경 때 수동 조정이 필요합니다. PPTX와 PNG는 검토자가 고치지 않은 첫 제출본입니다. [첫 PPTX 받기](skills/presentation-deck/examples/room-booking-first/report.pptx?raw=1) / [검토 결과와 사용 제한](skills/presentation-deck/examples/room-booking-first/README.md) / [실습 과제](skills/presentation-deck/practice/room-booking/BRIEF.md)
+
+[![회의실 예약 보고 첫 전달본 다섯 장](skills/presentation-deck/examples/room-booking-first/preview.png)](skills/presentation-deck/examples/room-booking-first/preview.png)
+
 **다른 주제의 독립 제작 첫 결과물**. 새 에이전트에게 고정 링크 하나만 주고 교육 영상 자막 검수 보고를 만들었습니다. 표지 요청 중복 방지와 수정 후 재검수 복귀를 확인했습니다. 마지막 장은 표로 정리됐지만 제목과 하단 설명을 더 줄일 수 있어 간결성은 부분 충족입니다. 검토자가 고치지 않은 첫 전달본입니다. [첫 PPTX 받기](skills/presentation-deck/examples/caption-review-first/report.pptx?raw=1) / [검토 결과와 사용 제한](skills/presentation-deck/examples/caption-review-first/README.md) / [실습 과제](skills/presentation-deck/practice/caption-review/BRIEF.md)
 
 [![교육 영상 자막 검수 보고 첫 전달본 다섯 장](skills/presentation-deck/examples/caption-review-first/preview.png)](skills/presentation-deck/examples/caption-review-first/preview.png)

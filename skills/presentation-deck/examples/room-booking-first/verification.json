@@ -1,0 +1,75 @@
+{
+  "source_commit": "953c350302f05de970cfca67d890c2b9d7d699a4",
+  "parent_changed_first_submission": false,
+  "sha256": {
+    "report.pptx": "bbc0fbce01807d3507fc2b573f3f74a338094f7edcb02c67410bf65d07e9ec4f",
+    "preview.png": "5587d6f5185626d62e71609f5dadcb4dcbfd99aa96432232a5e046cef21238b1"
+  },
+  "slides": 5,
+  "notes": 5,
+  "fonts_in_slides_and_layouts": [
+    "Pretendard"
+  ],
+  "sizes_pt_in_slides_and_layouts": [
+    12.0,
+    20.0,
+    21.0,
+    22.0,
+    22.5,
+    26.0,
+    33.0,
+    36.0,
+    42.0,
+    48.0
+  ],
+  "per_slide": [
+    {
+      "slide": 1,
+      "native_tables": 0,
+      "connectors": 0,
+      "shadow_effects": 0
+    },
+    {
+      "slide": 2,
+      "native_tables": 0,
+      "connectors": 5,
+      "shadow_effects": 0
+    },
+    {
+      "slide": 3,
+      "native_tables": 1,
+      "connectors": 0,
+      "shadow_effects": 0
+    },
+    {
+      "slide": 4,
+      "native_tables": 0,
+      "connectors": 6,
+      "shadow_effects": 0
+    },
+    {
+      "slide": 5,
+      "native_tables": 1,
+      "connectors": 0,
+      "shadow_effects": 0
+    }
+  ],
+  "last_slide_characters_excluding_whitespace_and_source": 105,
+  "all_five_pngs_visually_reviewed": true,
+  "native_font_substitution_independently_measured": false,
+  "actual_spoken_duration_measured": false,
+  "isolated_conversation": true,
+  "isolated_filesystem": false,
+  "size_inventory_includes_unused_layout_defaults": true,
+  "source_text_file_sha256_before_git_line_ending_normalization": {
+    "제작기록.md": "56c16f987b4c537ab54909afe7ed7162a80a325c23c881882a40cecdf7d8e07d",
+    "speaker-notes.json": "fa4fc3da100b46d10c5ddfc00ea11b34c92acd9793420df6ce6c7f759f1c76fd"
+  },
+  "resolved_title_size_pt_for_each_slide": [
+    36,
+    36,
+    36,
+    36,
+    36
+  ]
+}
