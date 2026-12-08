@@ -16,6 +16,8 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
+[새 주제의 독립 제작 과제](skills/presentation-deck/practice/request-handoff/BRIEF.md)는 사내 요청의 전달과 담당 수락을 구분하는 3분 업무 보고입니다. 스킬과 공통 디자인 기준을 읽고 관계를 설명하는 도형을 선택하는 실습입니다.
+
 **같은 보고 개선본**. 반복 설명을 덜어 제목과 본문을 공백 제외 340자에서 205자로 줄였습니다. 가상 화면, 좌우 비교와 판단표를 크게 배치한 네 장입니다. [PPTX 받기](skills/presentation-deck/examples/document-version-refined/report.pptx?raw=1) / [전후 나란히 보기](skills/presentation-deck/examples/document-version-refined/comparison.png) / [검증과 사용 제한](skills/presentation-deck/examples/document-version-refined/README.md)
 
 [![같은 업무 보고 개선본 네 장](skills/presentation-deck/examples/document-version-refined/preview.png)](skills/presentation-deck/examples/document-version-refined/preview.png)
