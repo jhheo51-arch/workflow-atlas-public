@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-08",
+  "scope": "HTTP reachability of company guide external links; web content evidence recorded separately",
+  "results": [
+    {
+      "url": "https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/visualizations/scatterplot",
+      "guides": [
+        "adobe"
+      ],
+      "status": 200,
+      "final_url": "https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/visualizations/scatterplot",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://spectrum.adobe.com/foundations/typography/overview",
+      "guides": [
+        "adobe"
+      ],
+      "status": 200,
+      "final_url": "https://spectrum.adobe.com/foundations/typography/overview",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/charting-data",
+      "guides": [
+        "apple"
+      ],
+      "status": 200,
+      "final_url": "https://developer.apple.com/design/human-interface-guidelines/charting-data",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography",
+      "guides": [
+        "apple"
+      ],
+      "status": 200,
+      "final_url": "https://developer.apple.com/design/human-interface-guidelines/typography",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://www.atlassian.com/data/charts/funnel-chart-complete-guide",
+      "guides": [
+        "atlassian"
+      ],
+      "status": 200,
+      "final_url": "https://www.atlassian.com/data/charts/funnel-chart-complete-guide",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://atlassian.design/foundations/typography",
+      "guides": [
+        "atlassian"
+      ],
+      "status": 200,
+      "final_url": "https://atlassian.design/foundations/typography",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout",
+      "guides": [
+        "github"
+      ],
+      "status": 200,
+      "final_url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://primer.style/product/primitives/typography/",
+      "guides": [
+        "github"
+      ],
+      "status": 200,
+      "final_url": "https://primer.style/product/primitives/typography/",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://developers.google.com/chart/interactive/docs/gallery/timeline",
+      "guides": [
+        "google"
+      ],
+      "status": 200,
+      "final_url": "https://developers.google.com/chart/interactive/docs/gallery/timeline",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://m3.material.io/styles/typography/fonts",
+      "guides": [
+        "google"
+      ],
+      "status": 200,
+      "final_url": "https://m3.material.io/styles/typography/fonts",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20260202현대오토에버_2025년_연간_경영실적_발표.pdf",
+      "guides": [
+        "hyundai"
+      ],
+      "status": 200,
+      "final_url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20260202%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84_2025%EB%85%84_%EC%97%B0%EA%B0%84_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EB%B0%9C%ED%91%9C.pdf",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://www.hyundai-autoever.com/kor/about/summary/company-introduction/contents.do?cntnSeq=172",
+      "guides": [
+        "hyundai"
+      ],
+      "status": 200,
+      "final_url": "https://www.hyundai-autoever.com/kor/about/summary/company-introduction/contents.do?cntnSeq=172",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/overview",
+      "guides": [
+        "ibm"
+      ],
+      "status": 200,
+      "final_url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/overview",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/overview",
+      "guides": [
+        "ibm"
+      ],
+      "status": 200,
+      "final_url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/overview",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/color/tokens",
+      "guides": [
+        "ibm"
+      ],
+      "status": 200,
+      "final_url": "https://www.carbondesignsystem.com/building-blocks/foundations/color/tokens",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-waterfall-charts",
+      "guides": [
+        "microsoft"
+      ],
+      "status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-waterfall-charts",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/typography/",
+      "guides": [
+        "microsoft"
+      ],
+      "status": 200,
+      "final_url": "https://fluent2.microsoft.design/typography/",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://s205.q4cdn.com/626266368/files/content_files/Q3-FY27-Quarterly-Investor-Deck.pdf",
+      "guides": [
+        "salesforce"
+      ],
+      "status": 200,
+      "final_url": "https://s205.q4cdn.com/626266368/files/content_files/Q3-FY27-Quarterly-Investor-Deck.pdf",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_slds_default_typeface.htm&language=en_US&release=232&type=5",
+      "guides": [
+        "salesforce"
+      ],
+      "status": 200,
+      "final_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_slds_default_typeface.htm&language=en_US&release=232&type=5",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://images.samsung.com/kdp/ir/events/2025/2025_4Q_conference_kor.pdf",
+      "guides": [
+        "samsung"
+      ],
+      "status": 200,
+      "final_url": "https://images.samsung.com/kdp/ir/events/2025/2025_4Q_conference_kor.pdf",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://www.samsung.com/us/about-us/brand-identity/color-and-typo/",
+      "guides": [
+        "samsung"
+      ],
+      "status": 200,
+      "final_url": "https://www.samsung.com/us/about-us/brand-identity/color-and-typo/",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://design.samsung.com/global/contents/samsungone/",
+      "guides": [
+        "samsung"
+      ],
+      "status": 200,
+      "final_url": "https://design.samsung.com/global/contents/samsungone/",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://www.samsung.com/sec/about-us/brand-identity/logo/",
+      "guides": [
+        "samsung"
+      ],
+      "status": 200,
+      "final_url": "https://www.samsung.com/sec/about-us/brand-identity/logo/",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://shopify.dev/docs/apps/build/app-home/migrate-from-polaris-react/data-table",
+      "guides": [
+        "shopify"
+      ],
+      "status": 200,
+      "final_url": "https://shopify.dev/docs/apps/build/app-home/migrate-from-polaris-react/data-table",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://shopify.dev/docs/apps/build/app-home/polaris2",
+      "guides": [
+        "shopify"
+      ],
+      "status": 200,
+      "final_url": "https://shopify.dev/docs/apps/build/app-home/polaris2",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://toss.tech/article/8-writing-principles-of-toss",
+      "guides": [
+        "toss"
+      ],
+      "status": 200,
+      "final_url": "https://toss.tech/article/8-writing-principles-of-toss",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9R701Rc3rJc",
+      "guides": [
+        "toss"
+      ],
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=9R701Rc3rJc",
+      "check": "HTTP response only, not content or visual verification"
+    },
+    {
+      "url": "https://tossmini-docs.toss.im/tds-mobile/foundation/colors/",
+      "guides": [
+        "toss"
+      ],
+      "status": 200,
+      "final_url": "https://tossmini-docs.toss.im/tds-mobile/foundation/colors/",
+      "check": "HTTP response only, not content or visual verification"
+    }
+  ]
+}

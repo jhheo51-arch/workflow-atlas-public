@@ -14,6 +14,12 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 실습 도중 RFP 대응표가 5열로 보이면 이전 양식입니다. [같은 버전의 자료로 실습하기](https://github.com/jhheo51-arch/workflow-atlas-public/blob/fb9de5bb11d9c61fa745c4b7672b47e767c452d6/examples/reward-conditions-20261207-v1/README.md)를 열어 이어가세요.
 
+## 발표자료 디자인 기준
+
+[공통 제작 기준과 12개 기업 선택표](skills/presentation-deck/design-guide.md) / [기업별 문서 폴더](skills/presentation-deck/design.md/) / [2026-12-08 검증 결과](skills/presentation-deck/design-audit-20261208.md)
+
+기업별 문서에 색상 HEX와 용도, 공식 자료의 서체와 실제 제작용 Pretendard, 글자 크기, 여백, 도입과 근거 및 마무리 구조, 도형과 표 규칙을 담았습니다. **공식 자료에서 확인한 값과 Atlas가 제안한 제작값을 구분**하며, 미확인 공식값은 `[확인]`으로 남겼습니다. 65개 글자색과 배경색 조합을 계산해 4.5:1 이상을 확인했습니다. 이 결과는 문서 및 색상 검증이며 12개 스타일의 실제 발표 효과를 검증했다는 뜻은 아닙니다.
+
 ## 발표자료 예시
 
 **다른 주제의 독립 제작 첫 결과물**. 새 에이전트에게 고정 링크 하나만 주고 교육 영상 자막 검수 보고를 만들었습니다. 표지 요청 중복 방지와 수정 후 재검수 복귀를 확인했습니다. 마지막 장은 표로 정리됐지만 제목과 하단 설명을 더 줄일 수 있어 간결성은 부분 충족입니다. 검토자가 고치지 않은 첫 전달본입니다. [첫 PPTX 받기](skills/presentation-deck/examples/caption-review-first/report.pptx?raw=1) / [검토 결과와 사용 제한](skills/presentation-deck/examples/caption-review-first/README.md) / [실습 과제](skills/presentation-deck/practice/caption-review/BRIEF.md)
@@ -38,7 +44,7 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ### 같은 3분 보고를 세 가지 디자인으로 보기
 
-두 PNG를 재압축해 줄인 3,782바이트를 같은 자료로 설명합니다. 왼쪽은 취할 행동, 가운데는 전체에서 줄어든 비율, 오른쪽은 파일별 정확한 값에 초점을 맞췄습니다. 미리보기를 누르면 세 장을 크게 볼 수 있습니다.
+**아래 세 예시는 서체 통일 전 배치 참고용입니다. 최신 기준 준수 검증본은 아닙니다.** 두 PNG를 재압축해 줄인 3,782바이트를 같은 자료로 설명합니다. 왼쪽은 취할 행동, 가운데는 전체에서 줄어든 비율, 오른쪽은 파일별 정확한 값에 초점을 맞췄습니다. 미리보기를 누르면 세 장을 크게 볼 수 있습니다.
 
 | 토스 | Apple | 삼성전자 |
 | --- | --- | --- |

@@ -1,0 +1,592 @@
+{
+  "date": "2026-12-08",
+  "method": "sRGB linearization; (Lmax + 0.05) / (Lmin + 0.05); opaque flat colors only",
+  "scope": "Atlas palette pairs, not official brand palettes or rendered slides",
+  "checks": [
+    {
+      "guide": "toss",
+      "role": "본문 / 주 배경",
+      "foreground": "#191F28",
+      "background": "#F4F7FB",
+      "ratio": 15.4136,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "toss",
+      "role": "본문 / 대비 면",
+      "foreground": "#191F28",
+      "background": "#FFFFFF",
+      "ratio": 16.5619,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "toss",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#185ADB",
+      "background": "#F4F7FB",
+      "ratio": 5.5456,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "toss",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#185ADB",
+      "background": "#FFFFFF",
+      "ratio": 5.9588,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "toss",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#185ADB",
+      "ratio": 5.9588,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "salesforce",
+      "role": "본문 / 주 배경",
+      "foreground": "#14243A",
+      "background": "#FFFFFF",
+      "ratio": 15.6344,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "salesforce",
+      "role": "본문 / 대비 면",
+      "foreground": "#14243A",
+      "background": "#FFFFFF",
+      "ratio": 15.6344,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "salesforce",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#145EC4",
+      "background": "#FFFFFF",
+      "ratio": 6.1261,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "salesforce",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#145EC4",
+      "background": "#FFFFFF",
+      "ratio": 6.1261,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "salesforce",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#145EC4",
+      "ratio": 6.1261,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "salesforce",
+      "role": "흰 글자 / 어두운 배경",
+      "foreground": "#FFFFFF",
+      "background": "#102343",
+      "ratio": 15.6309,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "samsung",
+      "role": "본문 / 주 배경",
+      "foreground": "#122C4A",
+      "background": "#FFFFFF",
+      "ratio": 14.1426,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "samsung",
+      "role": "본문 / 대비 면",
+      "foreground": "#122C4A",
+      "background": "#EDF3FA",
+      "ratio": 12.6621,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "samsung",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#174AA0",
+      "background": "#FFFFFF",
+      "ratio": 8.3216,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "samsung",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#174AA0",
+      "background": "#EDF3FA",
+      "ratio": 7.4504,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "samsung",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#174AA0",
+      "ratio": 8.3216,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "hyundai",
+      "role": "본문 / 주 배경",
+      "foreground": "#223446",
+      "background": "#FFFFFF",
+      "ratio": 12.7454,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "hyundai",
+      "role": "본문 / 대비 면",
+      "foreground": "#223446",
+      "background": "#E3EDF4",
+      "ratio": 10.7342,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "hyundai",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#365D7E",
+      "background": "#FFFFFF",
+      "ratio": 6.9448,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "hyundai",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#365D7E",
+      "background": "#E3EDF4",
+      "ratio": 5.8489,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "hyundai",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#365D7E",
+      "ratio": 6.9448,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "apple",
+      "role": "본문 / 주 배경",
+      "foreground": "#171717",
+      "background": "#FFFFFF",
+      "ratio": 17.9278,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "apple",
+      "role": "본문 / 대비 면",
+      "foreground": "#171717",
+      "background": "#FFFFFF",
+      "ratio": 17.9278,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "apple",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#174D91",
+      "background": "#FFFFFF",
+      "ratio": 8.377,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "apple",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#174D91",
+      "background": "#FFFFFF",
+      "ratio": 8.377,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "apple",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#174D91",
+      "ratio": 8.377,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "apple",
+      "role": "흰 글자 / 어두운 배경",
+      "foreground": "#FFFFFF",
+      "background": "#101113",
+      "ratio": 18.8914,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "ibm",
+      "role": "본문 / 주 배경",
+      "foreground": "#182735",
+      "background": "#FFFFFF",
+      "ratio": 15.2124,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "ibm",
+      "role": "본문 / 대비 면",
+      "foreground": "#182735",
+      "background": "#EAF2FF",
+      "ratio": 13.5052,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "ibm",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#124FA1",
+      "background": "#FFFFFF",
+      "ratio": 7.8984,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "ibm",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#124FA1",
+      "background": "#EAF2FF",
+      "ratio": 7.0121,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "ibm",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#124FA1",
+      "ratio": 7.8984,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "google",
+      "role": "본문 / 주 배경",
+      "foreground": "#20344A",
+      "background": "#FFFFFF",
+      "ratio": 12.7158,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "google",
+      "role": "본문 / 대비 면",
+      "foreground": "#20344A",
+      "background": "#F0F4F8",
+      "ratio": 11.5052,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "google",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#1555AF",
+      "background": "#FFFFFF",
+      "ratio": 7.1179,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "google",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#1555AF",
+      "background": "#F0F4F8",
+      "ratio": 6.4403,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "google",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#1555AF",
+      "ratio": 7.1179,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "google",
+      "role": "비교 글자 / 주 배경",
+      "foreground": "#8C651F",
+      "background": "#FFFFFF",
+      "ratio": 5.2548,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "microsoft",
+      "role": "본문 / 주 배경",
+      "foreground": "#193247",
+      "background": "#FFFFFF",
+      "ratio": 13.2195,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "microsoft",
+      "role": "본문 / 대비 면",
+      "foreground": "#193247",
+      "background": "#EDF2F7",
+      "ratio": 11.7369,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "microsoft",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#2359A2",
+      "background": "#FFFFFF",
+      "ratio": 6.9487,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "microsoft",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#2359A2",
+      "background": "#EDF2F7",
+      "ratio": 6.1694,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "microsoft",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#2359A2",
+      "ratio": 6.9487,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "microsoft",
+      "role": "비교 글자 / 주 배경",
+      "foreground": "#A75218",
+      "background": "#FFFFFF",
+      "ratio": 5.4359,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "shopify",
+      "role": "본문 / 주 배경",
+      "foreground": "#183A30",
+      "background": "#FFFFFF",
+      "ratio": 12.45,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "shopify",
+      "role": "본문 / 대비 면",
+      "foreground": "#183A30",
+      "background": "#F1F5F2",
+      "ratio": 11.3137,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "shopify",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#126447",
+      "background": "#FFFFFF",
+      "ratio": 7.1439,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "shopify",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#126447",
+      "background": "#F1F5F2",
+      "ratio": 6.4919,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "shopify",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#126447",
+      "ratio": 7.1439,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "adobe",
+      "role": "본문 / 주 배경",
+      "foreground": "#27222D",
+      "background": "#FFFFFF",
+      "ratio": 15.5214,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "adobe",
+      "role": "본문 / 대비 면",
+      "foreground": "#27222D",
+      "background": "#F5F1F6",
+      "ratio": 13.8919,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "adobe",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#733D88",
+      "background": "#FFFFFF",
+      "ratio": 7.6309,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "adobe",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#733D88",
+      "background": "#F5F1F6",
+      "ratio": 6.8298,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "adobe",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#733D88",
+      "ratio": 7.6309,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "atlassian",
+      "role": "본문 / 주 배경",
+      "foreground": "#19334D",
+      "background": "#FFFFFF",
+      "ratio": 12.9467,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "atlassian",
+      "role": "본문 / 대비 면",
+      "foreground": "#19334D",
+      "background": "#F1F5FA",
+      "ratio": 11.8256,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "atlassian",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#22568F",
+      "background": "#FFFFFF",
+      "ratio": 7.5114,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "atlassian",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#22568F",
+      "background": "#F1F5FA",
+      "ratio": 6.8609,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "atlassian",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#22568F",
+      "ratio": 7.5114,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "atlassian",
+      "role": "비교 글자 / 주 배경",
+      "foreground": "#A94F0D",
+      "background": "#FFFFFF",
+      "ratio": 5.5101,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "github",
+      "role": "본문 / 주 배경",
+      "foreground": "#252333",
+      "background": "#FFFFFF",
+      "ratio": 15.3635,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "github",
+      "role": "본문 / 대비 면",
+      "foreground": "#252333",
+      "background": "#F5F3FA",
+      "ratio": 13.9611,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "github",
+      "role": "강조 글자 / 주 배경",
+      "foreground": "#663693",
+      "background": "#FFFFFF",
+      "ratio": 8.3534,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "github",
+      "role": "강조 글자 / 대비 면",
+      "foreground": "#663693",
+      "background": "#F5F3FA",
+      "ratio": 7.5909,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "guide": "github",
+      "role": "흰 글자 / 강조 면",
+      "foreground": "#FFFFFF",
+      "background": "#663693",
+      "ratio": 8.3534,
+      "minimum": 4.5,
+      "pass": true
+    }
+  ]
+}
