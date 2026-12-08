@@ -1,0 +1,78 @@
+{
+  "before_sha256": "c29b20e76f6d039ade9555fe8cf3cdba7bebdf26cd439fb293661eca74b126ba",
+  "after_sha256": "fe5ce4fe21c12c9ccdf6f2d95fe86529590f7712b5999dd98666f2f47305df1d",
+  "slide": 3,
+  "group": "D-work-supplement",
+  "dx_pt": -18.0,
+  "dy_pt": 5.0,
+  "objects": [
+    {
+      "name": "D-work-supplement",
+      "text": null,
+      "dx_pt": -18.0,
+      "dy_pt": 5.0
+    },
+    {
+      "name": "D-body",
+      "text": "정보 보완접수 담당자",
+      "dx_pt": -18.0,
+      "dy_pt": 5.0
+    },
+    {
+      "name": "D-label-return",
+      "text": "보완 후 재확인",
+      "dx_pt": -18.0,
+      "dy_pt": 5.0
+    }
+  ],
+  "connectors": [
+    {
+      "name": "D-return-B",
+      "start": {
+        "id": "8",
+        "idx": "2"
+      },
+      "end": {
+        "id": "6",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B-to-D",
+      "start": {
+        "id": "6",
+        "idx": "3"
+      },
+      "end": {
+        "id": "8",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B-to-C",
+      "start": {
+        "id": "6",
+        "idx": "0"
+      },
+      "end": {
+        "id": "7",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "A-to-B",
+      "start": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "6",
+        "idx": "1"
+      },
+      "preserved": true
+    }
+  ]
+}

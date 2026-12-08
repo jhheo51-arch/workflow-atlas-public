@@ -1,0 +1,78 @@
+{
+  "before_sha256": "c29b20e76f6d039ade9555fe8cf3cdba7bebdf26cd439fb293661eca74b126ba",
+  "after_sha256": "00c6d0541bc2b5402708f0db4526f8c3047a0a95f6b91f0fe6624036bc542a83",
+  "slide": 3,
+  "group": "A-work-arrival",
+  "dx_pt": 18.0,
+  "dy_pt": -9.5,
+  "objects": [
+    {
+      "name": "A-work-arrival",
+      "text": null,
+      "dx_pt": 18.0,
+      "dy_pt": -9.5
+    },
+    {
+      "name": "A-body",
+      "text": "도착 등록접수 담당자",
+      "dx_pt": 18.0,
+      "dy_pt": -9.5
+    },
+    {
+      "name": "A-label-arrival",
+      "text": "도착 기록",
+      "dx_pt": 18.0,
+      "dy_pt": -9.5
+    }
+  ],
+  "connectors": [
+    {
+      "name": "D-return-B",
+      "start": {
+        "id": "8",
+        "idx": "2"
+      },
+      "end": {
+        "id": "6",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B-to-D",
+      "start": {
+        "id": "6",
+        "idx": "3"
+      },
+      "end": {
+        "id": "8",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B-to-C",
+      "start": {
+        "id": "6",
+        "idx": "0"
+      },
+      "end": {
+        "id": "7",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "A-to-B",
+      "start": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "6",
+        "idx": "1"
+      },
+      "preserved": true
+    }
+  ]
+}

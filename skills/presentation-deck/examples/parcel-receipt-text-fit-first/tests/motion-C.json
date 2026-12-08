@@ -1,0 +1,66 @@
+{
+  "before_sha256": "c29b20e76f6d039ade9555fe8cf3cdba7bebdf26cd439fb293661eca74b126ba",
+  "after_sha256": "4ecd57b069ce1777c8fd22250ffc031a581083342d1d2044ac0846acedd80b6a",
+  "slide": 3,
+  "group": "C-work-close",
+  "dx_pt": 18.4615,
+  "dy_pt": 13.8461,
+  "objects": [
+    {
+      "name": "C-work-close",
+      "text": "기록 종료접수 담당자",
+      "dx_pt": 18.4615,
+      "dy_pt": 13.8461
+    }
+  ],
+  "connectors": [
+    {
+      "name": "D-return-B",
+      "start": {
+        "id": "8",
+        "idx": "2"
+      },
+      "end": {
+        "id": "6",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B-to-D",
+      "start": {
+        "id": "6",
+        "idx": "3"
+      },
+      "end": {
+        "id": "8",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B-to-C",
+      "start": {
+        "id": "6",
+        "idx": "0"
+      },
+      "end": {
+        "id": "7",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "A-to-B",
+      "start": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "6",
+        "idx": "1"
+      },
+      "preserved": true
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "before_sha256": "c29b20e76f6d039ade9555fe8cf3cdba7bebdf26cd439fb293661eca74b126ba",
+  "after_sha256": "9bfafcaa3fa17ac61cebf726cc10ad1a999989733372243984694f812d0c2b06",
+  "slide": 3,
+  "group": "B-work-confirm",
+  "dx_pt": 25.0,
+  "dy_pt": -18.0,
+  "objects": [
+    {
+      "name": "B-work-confirm",
+      "text": null,
+      "dx_pt": 25.0,
+      "dy_pt": -18.0
+    },
+    {
+      "name": "B-body",
+      "text": "수령 확인수령인",
+      "dx_pt": 25.0,
+      "dy_pt": -18.0
+    },
+    {
+      "name": "B-label-received",
+      "text": "본인 수령",
+      "dx_pt": 25.0,
+      "dy_pt": -18.0
+    },
+    {
+      "name": "B-label-missing",
+      "text": "미수령",
+      "dx_pt": 25.0,
+      "dy_pt": -18.0
+    }
+  ],
+  "connectors": [
+    {
+      "name": "D-return-B",
+      "start": {
+        "id": "8",
+        "idx": "2"
+      },
+      "end": {
+        "id": "6",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B-to-D",
+      "start": {
+        "id": "6",
+        "idx": "3"
+      },
+      "end": {
+        "id": "8",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B-to-C",
+      "start": {
+        "id": "6",
+        "idx": "0"
+      },
+      "end": {
+        "id": "7",
+        "idx": "2"
+      },
+      "preserved": true
+    },
+    {
+      "name": "A-to-B",
+      "start": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "6",
+        "idx": "1"
+      },
+      "preserved": true
+    }
+  ]
+}
