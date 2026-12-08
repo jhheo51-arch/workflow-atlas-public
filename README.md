@@ -8,7 +8,7 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 | [결과 전달 전 검증](skills/check-the-delivery/SKILL.md) | 수정본이나 시제품을 전달하기 직전 | 확인한 동작, 확인 환경, 남은 제한 |
 | [1페이지 핵심 보고](skills/one-page-brief/SKILL.md) | 검증 결과를 한 장으로 보고하고 결정이 필요할 때 | 결론, 근거, 적용 범위와 다음 판단 조건 |
 | [RFP 작성과 대응](skills/rfp/SKILL.md) | 제안요청서를 작성하거나 접수한 요청에 대응할 때 | 요구사항과 증빙, 평가 및 검수표, [OptiMesh 가상 예시](skills/rfp/examples/optimesh-rfp-20261126-v1.md) |
-| [발표자료 제작](skills/presentation-deck/SKILL.md) | 관찰 기록이나 보고서를 발표로 옮길 때 | 편집 가능한 PPTX와 발표자 노트 |
+| [발표자료 제작](skills/presentation-deck/SKILL.md) | 관찰 기록이나 보고서를 발표로 옮길 때 | 발표자 노트가 포함된 PPTX와 전체 미리보기 PNG |
 
 [금융앱 리워드 실습](examples/reward-conditions-20261207-v1/README.md)에서 가상 관찰을 읽고, 범위 정리, 한 장 보고, 결과 검증, 모의 발주와 응답 검토까지 진행하세요.
 
@@ -22,9 +22,13 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 [편집 가능한 PPTX 다운로드](skills/presentation-deck/examples/reward-brief-20261208-v1.pptx?raw=1) | [제작 전에 읽는 디자인 기준](skills/presentation-deck/design.md) | [스킬 사용법과 호출 예시](skills/presentation-deck/SKILL.md)
 
+**교육 발표 예시**. 가상 독서 모임의 발언에서 담당자, 결과물, 기한을 찾아 회의록 한 줄을 쓰는 3분 실습입니다. [PPTX 다운로드](skills/presentation-deck/examples/meeting-minutes-20261208-v1.pptx?raw=1) | [네 장 미리보기](skills/presentation-deck/examples/meeting-minutes-preview.png)
+
 ## 사용 방법
 
 저장소에서 원하는 `SKILL.md`를 열어 도구에 읽혀도 됩니다. 프로젝트에서 계속 쓰려면 스킬 폴더 전체를 Codex의 `.agents/skills/` 또는 Claude Code의 `.claude/skills/`에 복사한 뒤 새 세션에서 해당 스킬을 선택하세요. [Codex 스킬 경로](https://developers.openai.com/api/reference/cli), [Claude Code 스킬 안내](https://code.claude.com/docs/en/skills)
+
+도구에서 고정 커밋 링크를 열 수 없으면 공개 저장소를 복제한 뒤 링크 끝의 커밋을 선택하세요. 선택한 버전의 README에서 스킬 파일과 디자인 기준을 열 수 있습니다.
 
 예를 들어 `scope-the-work`로 “문의 양식을 짧게 만들어 주세요”를 검토하면, 어떤 항목에서 입력이 막히는지와 제출까지 확인할 조건을 먼저 정합니다. 수정 뒤 `check-the-delivery`로 모바일과 키보드에서 실제로 제출할 수 있는지 확인합니다.
 
