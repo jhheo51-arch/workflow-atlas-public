@@ -22,6 +22,12 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
+[내 발표 레퍼런스 모음: 여덟 가지 목적에서 고르기](skills/presentation-deck/reference-library/README.md). 승인 요청, 가상 화면 비교, 업무 인계, 품질 검수, 관찰 기록과 세 가지 숫자 보고를 PPTX, 미리보기, 가져다 쓸 구성과 함께 정리했습니다. 최신 제작 기준과 이전 배치 참고본의 차이도 표시했습니다.
+
+**짧은 표지와 실제 연결선의 첫 제출본**. 새 에이전트가 보완한 고정 커밋으로 같은 보고를 다시 만들었습니다. 출처와 공백 제외 표지 82자에서 49자, 마지막 장 105자에서 83자로 줄었습니다. 복귀선은 양 끝이 연결된 한 개의 기본 연결선이며, 양쪽 도형 이동 후 저장과 재열기에서 연결을 유지했습니다. 검토자가 PPTX와 PNG를 고치지 않았습니다. [첫 PPTX 받기](skills/presentation-deck/examples/room-booking-connected/report.pptx?raw=1) / [이전과 이번 나란히 보기](skills/presentation-deck/examples/room-booking-connected/comparison.png) / [이동 시험과 검토 기록](skills/presentation-deck/examples/room-booking-connected/README.md)
+
+[![짧은 표지와 실제 연결선을 적용한 첫 제출본](skills/presentation-deck/examples/room-booking-connected/preview.png)](skills/presentation-deck/examples/room-booking-connected/preview.png)
+
 **보완한 디자인 기준의 새 주제 첫 결과물**. 이전 대화가 없는 새 에이전트에게 고정 과제 링크 하나만 전달해 회의실 예약 보고를 만들었습니다. Pretendard, 큰 글자와 여백, 시간 비교와 재확인 복귀 경로를 확인했습니다. 표지와 마지막 장 문장은 더 줄일 수 있고 복귀선은 배치 변경 때 수동 조정이 필요합니다. PPTX와 PNG는 검토자가 고치지 않은 첫 제출본입니다. [첫 PPTX 받기](skills/presentation-deck/examples/room-booking-first/report.pptx?raw=1) / [검토 결과와 사용 제한](skills/presentation-deck/examples/room-booking-first/README.md) / [실습 과제](skills/presentation-deck/practice/room-booking/BRIEF.md)
 
 [![회의실 예약 보고 첫 전달본 다섯 장](skills/presentation-deck/examples/room-booking-first/preview.png)](skills/presentation-deck/examples/room-booking-first/preview.png)

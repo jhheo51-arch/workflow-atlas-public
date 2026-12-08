@@ -1,0 +1,61 @@
+[
+  {
+    "kind": "baseline",
+    "beginConnected": -1,
+    "endConnected": -1,
+    "beginName": "Revise",
+    "endName": "Check",
+    "beginSite": 4,
+    "endSite": 1,
+    "arrowEnd": 3,
+    "left": 479.0,
+    "top": 175.0,
+    "width": 399.0,
+    "height": 235.0,
+    "sourceX": 650.0,
+    "sourceY": 365.0,
+    "targetX": 365.0,
+    "targetY": 175.0
+  },
+  {
+    "kind": "source-moved-saved-reopened",
+    "beginConnected": -1,
+    "endConnected": -1,
+    "beginName": "Revise",
+    "endName": "Check",
+    "beginSite": 4,
+    "endSite": 1,
+    "arrowEnd": 3,
+    "left": 479.0,
+    "top": 175.0,
+    "width": 411.0,
+    "height": 223.0,
+    "sourceX": 662.0,
+    "sourceY": 353.0,
+    "targetX": 365.0,
+    "targetY": 175.0
+  },
+  {
+    "kind": "target-moved-saved-reopened",
+    "beginConnected": -1,
+    "endConnected": -1,
+    "beginName": "Revise",
+    "endName": "Check",
+    "beginSite": 4,
+    "endSite": 1,
+    "arrowEnd": 3,
+    "left": 491.0,
+    "top": 187.0,
+    "width": 387.0,
+    "height": 223.0,
+    "sourceX": 650.0,
+    "sourceY": 365.0,
+    "targetX": 377.0,
+    "targetY": 187.0
+  },
+  {
+    "kind": "text-edited-saved-reopened",
+    "title": "확대할 조건은? 검증",
+    "tableCell": "확대 검토(검증)"
+  }
+]

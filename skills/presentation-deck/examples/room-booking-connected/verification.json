@@ -1,0 +1,138 @@
+{
+  "input_commit": "d12ebf3cd91a8a298cc7ac8ac1f97377bc6a2b9e",
+  "parent_modified_first_pptx_or_preview": false,
+  "sha256": {
+    "report.pptx": "1ace30a2e3b8f0f1e9443fd44813c7adf71b24e41900070f08d274d20eb944e9",
+    "preview.png": "0ce97ad3aa51d319b163833f68f5b321fe2fe053d2d72d00d05cb73a9bec734a",
+    "movement-tests/baseline.png": "a68cfad939e9019112e1012fe916220d3338418c55aa30cbe1fcfbb79011f675",
+    "movement-tests/source-moved.png": "af208cd03573e3900a0ce759372798caf7ed0848434915698ac9a6258a994c6e",
+    "movement-tests/target-moved.png": "0f637b2fee75efcfbddcdbabe211bb46d5a90fab6639adbaf7c790d026e93116",
+    "movement-tests/source-moved.pptx": "9c914523b7cdcefa2c981dbc28bb84f45348b41bdab93fce07f57a9057eb1e2a",
+    "movement-tests/target-moved.pptx": "c4d17e0acb683393cf0598ed0bea4503b540e61265cc9c466942032e31e134b7"
+  },
+  "count_basis": "공백과 출처 제외, 제목과 본문 및 표 포함. 문장부호 포함. 노트 제외.",
+  "before": [
+    {
+      "slide": 1,
+      "title": 30,
+      "body": 52,
+      "source": 27,
+      "title_and_body": 82
+    },
+    {
+      "slide": 5,
+      "title": 22,
+      "body": 83,
+      "source": 27,
+      "title_and_body": 105
+    }
+  ],
+  "after": [
+    {
+      "slide": 1,
+      "title": 20,
+      "body": 29,
+      "source": 28,
+      "title_and_body": 49
+    },
+    {
+      "slide": 5,
+      "title": 7,
+      "body": 76,
+      "source": 28,
+      "title_and_body": 83
+    }
+  ],
+  "flow_connectors": [
+    {
+      "id": "12",
+      "name": "Request_to_Check",
+      "geometry": {
+        "prst": "straightConnector1"
+      },
+      "start": {
+        "id": "7",
+        "idx": "3"
+      },
+      "end": {
+        "id": "8",
+        "idx": "1"
+      },
+      "start_name": "Request",
+      "end_name": "Check"
+    },
+    {
+      "id": "13",
+      "name": "Check_to_Confirmed",
+      "geometry": {
+        "prst": "straightConnector1"
+      },
+      "start": {
+        "id": "8",
+        "idx": "3"
+      },
+      "end": {
+        "id": "9",
+        "idx": "1"
+      },
+      "start_name": "Check",
+      "end_name": "Confirmed"
+    },
+    {
+      "id": "14",
+      "name": "Check_to_Revise",
+      "geometry": {
+        "prst": "bentConnector2"
+      },
+      "start": {
+        "id": "8",
+        "idx": "2"
+      },
+      "end": {
+        "id": "10",
+        "idx": "1"
+      },
+      "start_name": "Check",
+      "end_name": "Revise"
+    },
+    {
+      "id": "15",
+      "name": "Revise_to_Check",
+      "geometry": {
+        "prst": "bentConnector4"
+      },
+      "start": {
+        "id": "10",
+        "idx": "3"
+      },
+      "end": {
+        "id": "8",
+        "idx": "0"
+      },
+      "start_name": "Revise",
+      "end_name": "Check"
+    }
+  ],
+  "slide_count": 5,
+  "notes_count": 5,
+  "native_tables": 2,
+  "shadow_effects": 0,
+  "parent_visual_review": [
+    "all five slides",
+    "source-moved.png",
+    "target-moved.png"
+  ],
+  "movement_test_producer_program": "PowerPoint 16.0",
+  "movement_source_delta_pt": [
+    12,
+    -12
+  ],
+  "movement_target_delta_pt": [
+    12,
+    12
+  ],
+  "parent_reviewed_test_script_without_endpoint_repair": true,
+  "independent_conversation": true,
+  "isolated_filesystem": false,
+  "actual_read_aloud_measured": false
+}
