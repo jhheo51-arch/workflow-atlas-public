@@ -16,6 +16,10 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
+**도형 기준 보완 후 독립 첫 전달본**. 새 에이전트가 고정 커밋 링크만 받고 만든 가상 ‘담당 수락 확인’ 보고입니다. 상태 전환과 담당 재지정 분기, 가상 기록 화면을 다섯 장에 담았습니다. 검토자가 PPTX와 PNG를 고치지 않았습니다. [첫 PPTX 받기](skills/presentation-deck/examples/request-handoff-first/report.pptx?raw=1) / [전체 미리보기](skills/presentation-deck/examples/request-handoff-first/preview.png) / [검증과 남은 개선점](skills/presentation-deck/examples/request-handoff-first/README.md)
+
+[![담당 수락 확인 보고 첫 전달본 다섯 장](skills/presentation-deck/examples/request-handoff-first/preview.png)](skills/presentation-deck/examples/request-handoff-first/preview.png)
+
 [새 주제의 독립 제작 과제](skills/presentation-deck/practice/request-handoff/BRIEF.md)는 사내 요청의 전달과 담당 수락을 구분하는 3분 업무 보고입니다. 스킬과 공통 디자인 기준을 읽고 관계를 설명하는 도형을 선택하는 실습입니다.
 
 **같은 보고 개선본**. 반복 설명을 덜어 제목과 본문을 공백 제외 340자에서 205자로 줄였습니다. 가상 화면, 좌우 비교와 판단표를 크게 배치한 네 장입니다. [PPTX 받기](skills/presentation-deck/examples/document-version-refined/report.pptx?raw=1) / [전후 나란히 보기](skills/presentation-deck/examples/document-version-refined/comparison.png) / [검증과 사용 제한](skills/presentation-deck/examples/document-version-refined/README.md)
