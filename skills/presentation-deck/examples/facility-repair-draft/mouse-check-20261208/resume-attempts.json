@@ -1,0 +1,40 @@
+[
+  {
+    "attempt": 1,
+    "target": "PowerPoint window mouse-R-B",
+    "observation": "Window found; get_window_state returned another foreground screen.",
+    "action": "Attempted activate_window then refresh.",
+    "computer_use_result": "Stopped with physical Escape indication.",
+    "mouse_clicks": 0,
+    "drags": 0,
+    "key_inputs": 0,
+    "files_changed": 0,
+    "escape_sent_by_agent": false,
+    "remaining_tests": [
+      "B",
+      "C",
+      "D",
+      "title-facing selection boundary",
+      "return-path proximity"
+    ]
+  },
+  {
+    "attempt": 2,
+    "target": "PowerPoint window R-B",
+    "observation": "Listed window id 17508934; state capture showed another foreground window.",
+    "action": "Attempted activate_window then refresh.",
+    "computer_use_result": "Stopped with physical Escape indication.",
+    "mouse_clicks": 0,
+    "drags": 0,
+    "key_inputs": 0,
+    "files_changed": 0,
+    "escape_sent_by_agent": false,
+    "remaining_tests": [
+      "B",
+      "C",
+      "D",
+      "title-facing selection boundary",
+      "return-path proximity"
+    ]
+  }
+]
