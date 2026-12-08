@@ -16,11 +16,13 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
+**수치 보고 예시**. 공개 이미지 두 장의 재압축 결과를 경영 보고 형식으로 정리했습니다. 대표 숫자, 파일별 비교표와 막대, 다음 배포의 판단 기준을 차례로 볼 수 있습니다. [보고 PPTX](skills/presentation-deck/examples/png-size-review-v2.pptx?raw=1) | [세 장 미리보기](skills/presentation-deck/examples/png-size-review-v2.png) | [적용한 Salesforce 가이드](skills/presentation-deck/design.md/salesforce.md)
+
 금융앱 기획자가 팀장에게 시제품 비교 시험을 요청하는 3분 발표입니다. 가상 이용자 한 명의 관찰 세 건을 네 장에 담았습니다. 아래 이미지를 누르면 크게 볼 수 있습니다.
 
 [![지급 시점 안내 시험을 요청하는 발표 네 장. 승인 요청, 회차별 관찰, 대안 비교, 시험 과제 순서입니다.](skills/presentation-deck/examples/preview.png)](skills/presentation-deck/examples/preview.png)
 
-[편집 가능한 PPTX 다운로드](skills/presentation-deck/examples/reward-brief-20261208-v1.pptx?raw=1) | [제작 전에 읽는 디자인 기준](skills/presentation-deck/design.md) | [스킬 사용법과 호출 예시](skills/presentation-deck/SKILL.md)
+[편집 가능한 PPTX 다운로드](skills/presentation-deck/examples/reward-brief-20261208-v1.pptx?raw=1) | [보고 목적별 12개 기업 디자인 가이드](skills/presentation-deck/design-guide.md) | [스킬 사용법과 호출 예시](skills/presentation-deck/SKILL.md)
 
 **교육 발표 예시**. 가상 독서 모임의 발언에서 담당자, 결과물, 기한을 찾아 회의록 한 줄을 쓰는 3분 실습입니다. [PPTX 다운로드](skills/presentation-deck/examples/meeting-minutes-20261208-v1.pptx?raw=1) | [네 장 미리보기](skills/presentation-deck/examples/meeting-minutes-preview.png)
 

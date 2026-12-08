@@ -2,6 +2,25 @@
 
 발표를 새로 만들거나 고칠 때마다 이 문서를 먼저 읽는다. 초안을 그리기 전에 **누가 무엇을 결정하는지**, **그 판단에 필요한 근거가 무엇인지**를 한 문장씩 쓴다. 제출 양식이 있으면 복사본에서 그 양식의 글꼴과 배치를 우선한다.
 
+## 발표 목적에 맞는 기업별 가이드 고르기
+
+지정받은 기업이 있으면 해당 파일을 먼저 읽는다. 별도 지정이 없으면 아래에서 청중이 내려야 할 결정에 가장 가까운 하나를 고른다. 원자료에서 관찰한 방식과 Atlas가 제안하는 배치를 각 파일에 구분했다. 색상값과 글자 크기는 Atlas의 제작 제안이다. 기업별 가이드의 시각 설정을 아래 공통 기본값보다 우선한다. 기업 로고나 전용 서체 없이도 사용할 수 있다.
+
+| 청중이 보려는 것 | 참고 가이드 |
+| --- | --- |
+| 고객이 다음에 할 행동 | [토스](design.md/toss.md) |
+| 경영진에게 핵심 수치 보고 | [Salesforce](design.md/salesforce.md) |
+| 사업부 또는 기간 비교 | [삼성전자](design.md/samsung.md) |
+| 정확한 수치와 변동 검토 | [현대오토에버](design.md/hyundai.md) |
+| 제품 변화 한 가지 설명 | [Apple](design.md/apple.md) |
+| 운영 지표의 패턴 탐색 | [IBM](design.md/ibm.md) |
+| 작업 소요 시간과 겹침 | [Google](design.md/google.md) |
+| 총액 변동 원인 설명 | [Microsoft](design.md/microsoft.md) |
+| 상품별 운영 조치 결정 | [Shopify](design.md/shopify.md) |
+| 두 지표 사이의 예외 탐색 | [Adobe](design.md/adobe.md) |
+| 절차의 이탈 지점 찾기 | [Atlassian](design.md/atlassian.md) |
+| 차기 출시 범위 결정 | [GitHub](design.md/github.md) |
+
 ## 기업 발표에서 가져온 세 가지 원칙
 
 2026년 12월 8일에 아래 발표자료의 해당 쪽을 확인했다. 쪽수는 표지를 포함한다.
