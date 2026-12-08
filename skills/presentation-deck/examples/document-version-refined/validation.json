@@ -1,0 +1,379 @@
+{
+  "before": {
+    "slides": [
+      {
+        "slide": 1,
+        "characters": 104,
+        "body_characters": 78,
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes": [
+          12.0,
+          24.0,
+          26.0,
+          28.0,
+          38.0
+        ],
+        "native_tables": 0,
+        "text": [
+          "문서 하나의 비교 시험을\n승인해 주세요",
+          "가상 제안 ",
+          "| ",
+          "실제 운영 자료 없음 ",
+          "| ",
+          "원자료",
+          ": ",
+          "사용자 제공 과제",
+          "1",
+          "공용 문서의 최신본 표시 시범 운영",
+          "공유 시작 페이지에\n공식 원본 링크",
+          ", ",
+          "갱신일",
+          ", ",
+          "관리 역할을 표시합니다",
+          ".",
+          "같은 원본을 더 정확히 찾는지 확인합니다",
+          "."
+        ],
+        "notes_present": true,
+        "explicit_shadow": 0
+      },
+      {
+        "slide": 2,
+        "characters": 104,
+        "body_characters": 78,
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes": [
+          12.0,
+          20.0,
+          22.0,
+          24.0,
+          28.0,
+          38.0
+        ],
+        "native_tables": 0,
+        "text": [
+          "시작 페이지에\n원본 정보 세 가지를 모읍니다",
+          "가상 제안 ",
+          "| ",
+          "실제 운영 자료 없음 ",
+          "| ",
+          "원자료",
+          ": ",
+          "사용자 제공 과제",
+          "2",
+          "공유 시작 페이지 ",
+          "(",
+          "가상 화면",
+          ")",
+          "공식 원본 열기 ",
+          "[",
+          "링크 확인",
+          "]",
+          "갱신일 ",
+          "[",
+          "확인",
+          "]",
+          "관리 역할 ",
+          "[",
+          "확인",
+          "]",
+          "표시값과 연결할 원본은 시험 전에 확인합니다",
+          "."
+        ],
+        "notes_present": true,
+        "explicit_shadow": 0
+      },
+      {
+        "slide": 3,
+        "characters": 118,
+        "body_characters": 92,
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes": [
+          12.0,
+          20.0,
+          22.0,
+          24.0,
+          26.0,
+          38.0
+        ],
+        "native_tables": 0,
+        "text": [
+          "두 경로에서\n같은 원본을 찾게 합니다",
+          "가상 제안 ",
+          "| ",
+          "실제 운영 자료 없음 ",
+          "| ",
+          "원자료",
+          ": ",
+          "사용자 제공 과제",
+          "3",
+          "기존 경로",
+          "공유 시작 페이지",
+          "공식 원본 찾기",
+          "공식 원본 찾기",
+          "두 조건에서 같은 항목을 기록합니다",
+          "원본 선택 결과 ",
+          "/ ",
+          "추가 질문 ",
+          "/ ",
+          "소요 시간",
+          "시험 담당자 ",
+          "[",
+          "확인",
+          "]    ",
+          "시행일 ",
+          "[",
+          "확인",
+          "]    ",
+          "참여자 ",
+          "[",
+          "확인",
+          "]"
+        ],
+        "notes_present": true,
+        "explicit_shadow": 0
+      },
+      {
+        "slide": 4,
+        "characters": 118,
+        "body_characters": 92,
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes": [
+          12.0,
+          22.0,
+          38.0
+        ],
+        "native_tables": 1,
+        "text": [
+          "시험 결과에 따라\n확대",
+          ", ",
+          "재시험",
+          ", ",
+          "보류를 나눕니다",
+          "가상 제안 ",
+          "| ",
+          "실제 운영 자료 없음 ",
+          "| ",
+          "원자료",
+          ": ",
+          "사용자 제공 과제",
+          "4",
+          "확인한 조건",
+          "결정",
+          "원본 오선택 감소\n갱신 링크 일치",
+          "확대 검토",
+          "갱신 누락",
+          "수정 후 재시험",
+          "기존 혼선 없음\n이동 부담만 증가",
+          "도입 보류",
+          "이번 승인 범위는 문서 하나의 비교 시험입니다",
+          "."
+        ],
+        "notes_present": true,
+        "explicit_shadow": 0
+      }
+    ],
+    "characters": 444,
+    "body_characters": 340,
+    "theme_fonts": [
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard"
+    ]
+  },
+  "after": {
+    "slides": [
+      {
+        "slide": 1,
+        "characters": 53,
+        "body_characters": 27,
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes": [
+          12.0,
+          22.0,
+          44.0
+        ],
+        "native_tables": 0,
+        "text": [
+          "가상 제안 ",
+          "| ",
+          "실제 운영 자료 없음 ",
+          "| ",
+          "원자료",
+          ": ",
+          "사용자 제공 과제",
+          "1",
+          "최신본 표시 시범 운영",
+          "공용 문서 하나의\n비교 시험을 승인해 주세요"
+        ],
+        "notes_present": true,
+        "explicit_shadow": 0
+      },
+      {
+        "slide": 2,
+        "characters": 97,
+        "body_characters": 71,
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes": [
+          12.0,
+          22.0,
+          24.0,
+          28.0,
+          40.0
+        ],
+        "native_tables": 0,
+        "text": [
+          "원본을 여는 곳을 하나로 모읍니다",
+          "가상 제안 ",
+          "| ",
+          "실제 운영 자료 없음 ",
+          "| ",
+          "원자료",
+          ": ",
+          "사용자 제공 과제",
+          "2",
+          "파일명만 다른 사본",
+          "안내문",
+          "_",
+          "최종",
+          "안내문",
+          "_",
+          "최종",
+          "_",
+          "수정",
+          "공유 시작 페이지 ",
+          "(",
+          "가상",
+          ")",
+          "원본 열기 ",
+          "[",
+          "확인",
+          "]",
+          "갱신일 ",
+          "[",
+          "확인",
+          "]",
+          "관리 역할 ",
+          "[",
+          "확인",
+          "]"
+        ],
+        "notes_present": true,
+        "explicit_shadow": 0
+      },
+      {
+        "slide": 3,
+        "characters": 69,
+        "body_characters": 43,
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes": [
+          12.0,
+          20.0,
+          26.0,
+          32.0,
+          40.0
+        ],
+        "native_tables": 0,
+        "text": [
+          "같은 공식 원본을 찾게 합니다",
+          "가상 제안 ",
+          "| ",
+          "실제 운영 자료 없음 ",
+          "| ",
+          "원자료",
+          ": ",
+          "사용자 제공 과제",
+          "3",
+          "기존 경로",
+          "공유 시작 페이지",
+          "공통 기록",
+          "원본 선택 결과 ",
+          "/ ",
+          "추가 질문 ",
+          "/ ",
+          "소요 시간"
+        ],
+        "notes_present": true,
+        "explicit_shadow": 0
+      },
+      {
+        "slide": 4,
+        "characters": 90,
+        "body_characters": 64,
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes": [
+          12.0,
+          22.0,
+          24.0,
+          40.0
+        ],
+        "native_tables": 1,
+        "text": [
+          "효과와 부담을 함께 보고 결정합니다",
+          "가상 제안 ",
+          "| ",
+          "실제 운영 자료 없음 ",
+          "| ",
+          "원자료",
+          ": ",
+          "사용자 제공 과제",
+          "4",
+          "판정 조건",
+          "결정",
+          "오선택 감소와\n갱신 링크 일치",
+          "확대 검토",
+          "갱신 누락",
+          "수정 후 재시험",
+          "기존 혼선 없고\n이동 부담만 증가",
+          "도입 보류"
+        ],
+        "notes_present": true,
+        "explicit_shadow": 0
+      }
+    ],
+    "characters": 309,
+    "body_characters": 205,
+    "theme_fonts": [
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard",
+      "Pretendard"
+    ]
+  },
+  "reduction_percent": 30.4,
+  "body_reduction_percent": 39.7,
+  "rendered_fonts": [
+    "Pretendard-Bold",
+    "Pretendard-Regular"
+  ],
+  "out_of_page": [],
+  "spoken_chars_including_spaces": 1325,
+  "estimated_speaking_seconds_at_450_chars_per_minute": 177,
+  "actual_speaking_time": "미측정",
+  "visual_inspection": "네 장 이미지 직접 확인. 잘림과 겹침 없음. 표지 하단 여백은 의도한 구성."
+}

@@ -16,6 +16,10 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
+**같은 보고 개선본**. 반복 설명을 덜어 제목과 본문을 공백 제외 340자에서 205자로 줄였습니다. 가상 화면, 좌우 비교와 판단표를 크게 배치한 네 장입니다. [PPTX 받기](skills/presentation-deck/examples/document-version-refined/report.pptx?raw=1) / [전후 나란히 보기](skills/presentation-deck/examples/document-version-refined/comparison.png) / [검증과 사용 제한](skills/presentation-deck/examples/document-version-refined/README.md)
+
+[![같은 업무 보고 개선본 네 장](skills/presentation-deck/examples/document-version-refined/preview.png)](skills/presentation-deck/examples/document-version-refined/preview.png)
+
 발표 기본 서체는 **Pretendard**입니다. 색상과 배치뿐 아니라 줄간격, 도형 내부 여백, 표 행 높이와 서체 대체까지 공통 기준을 적용합니다. [공통 제작 기준](skills/presentation-deck/design-guide.md) / [디자인 기준의 비판 검토](skills/presentation-deck/design-review-20261208.md)
 
 **같은 보고 재실습**. 최신 스킬로 같은 원자료를 다시 제작했습니다. 가상 화면과 좌우 비교는 개선됐고 전체 글자량은 거의 같았습니다. [이전과 이번 나란히 보기](skills/presentation-deck/examples/document-version-retrial/comparison.png) / [이번 첫 PPTX](skills/presentation-deck/examples/document-version-retrial/report.pptx?raw=1) / [15개 기업 자료 조사와 장별 평가](skills/presentation-deck/corporate-deck-review-20261208.md)
