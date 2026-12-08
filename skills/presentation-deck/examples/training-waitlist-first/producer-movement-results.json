@@ -1,0 +1,94 @@
+[
+  {
+    "copy": "C:\\STA Track\\Codex\\training-waitlist-20261208-v1\\검수-v2\\이동시험-v2-A-20261208-v1.pptx",
+    "deltas": [
+      {
+        "text": "운영 담당자\n다음 대기자 선정\n남은 자리 확인",
+        "dy": 12.0,
+        "name": "A_자리확인",
+        "dx": 18.0
+      },
+      {
+        "text": "자리 있음",
+        "dy": 12.0,
+        "name": "A_자리있음",
+        "dx": 18.0
+      }
+    ],
+    "selectedCount": 1,
+    "connectionsPreserved": true,
+    "requestedDy": 12,
+    "requestedDx": 18,
+    "group": "업무A_대기자와자리확인",
+    "saveReopen": true
+  },
+  {
+    "copy": "C:\\STA Track\\Codex\\training-waitlist-20261208-v1\\검수-v2\\이동시험-v2-B-20261208-v1.pptx",
+    "deltas": [
+      {
+        "text": "운영 담당자\n자리 제안 / 응답 대기\n동시 제안 금지\n미응답은 대기 유지",
+        "dy": -12.0,
+        "name": "B_제안대기",
+        "dx": -18.0
+      },
+      {
+        "text": "수락",
+        "dy": -12.0,
+        "name": "B_수락",
+        "dx": -18.0
+      },
+      {
+        "text": "거절 / 기한 경과",
+        "dy": -12.0,
+        "name": "B_종료조건",
+        "dx": -18.0
+      }
+    ],
+    "selectedCount": 1,
+    "connectionsPreserved": true,
+    "requestedDy": -12,
+    "requestedDx": -18,
+    "group": "업무B_제안과응답대기",
+    "saveReopen": true
+  },
+  {
+    "copy": "C:\\STA Track\\Codex\\training-waitlist-20261208-v1\\검수-v2\\이동시험-v2-C-20261208-v1.pptx",
+    "deltas": [
+      {
+        "text": "운영 담당자\n참가 확정",
+        "dy": 12.0,
+        "name": "업무C_참가확정",
+        "dx": -18.0
+      }
+    ],
+    "selectedCount": 1,
+    "connectionsPreserved": true,
+    "requestedDy": 12,
+    "requestedDx": -18,
+    "group": "업무C_참가확정",
+    "saveReopen": true
+  },
+  {
+    "copy": "C:\\STA Track\\Codex\\training-waitlist-20261208-v1\\검수-v2\\이동시험-v2-D-20261208-v1.pptx",
+    "deltas": [
+      {
+        "text": "운영 담당자\n제안 종료\n자리 돌려놓기",
+        "dy": -12.0,
+        "name": "D_제안종료",
+        "dx": 18.0
+      },
+      {
+        "text": "종료 후 재확인",
+        "dy": -12.0,
+        "name": "D_복귀조건",
+        "dx": 18.0
+      }
+    ],
+    "selectedCount": 1,
+    "connectionsPreserved": true,
+    "requestedDy": -12,
+    "requestedDx": 18,
+    "group": "업무D_제안종료",
+    "saveReopen": true
+  }
+]

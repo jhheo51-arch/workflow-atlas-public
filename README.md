@@ -22,7 +22,11 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
-[내 발표 레퍼런스 모음: 여덟 가지 목적에서 고르기](skills/presentation-deck/reference-library/README.md). 승인 요청, 가상 화면 비교, 업무 인계, 품질 검수, 관찰 기록과 세 가지 숫자 보고를 PPTX, 미리보기, 가져다 쓸 구성과 함께 정리했습니다. 최신 제작 기준과 이전 배치 참고본의 차이도 표시했습니다.
+[내 발표 레퍼런스 모음: 아홉 가지 목적에서 고르기](skills/presentation-deck/reference-library/README.md). 승인 요청, 가상 화면 비교, 업무 인계, 품질 검수, 관찰 기록, 세 가지 숫자 보고와 대기자 자리 제안을 PPTX, 미리보기, 가져다 쓸 구성과 함께 정리했습니다. 최신 제작 기준과 이전 배치 참고본의 차이도 표시했습니다.
+
+**역할명과 라벨이 함께 움직이는 새 주제 첫 제출본**. 새 에이전트에게 고정 커밋 링크 하나만 전달해 교육 대기자 보고를 제작시켰습니다. 네 업무를 각각 이동하고 저장 후 다시 열어 본체, 역할명과 소속 라벨의 동반 이동 및 연결 유지를 확인했습니다. PPTX와 PNG는 검토자가 수정하지 않은 첫 제출본입니다. [첫 PPTX 받기](skills/presentation-deck/examples/training-waitlist-first/report.pptx?raw=1) / [이동 사용법과 검토 기록](skills/presentation-deck/examples/training-waitlist-first/README.md)
+
+[![교육 대기자 보고 첫 제출본](skills/presentation-deck/examples/training-waitlist-first/preview.png)](skills/presentation-deck/examples/training-waitlist-first/preview.png)
 
 **짧은 표지와 실제 연결선의 첫 제출본**. 새 에이전트가 보완한 고정 커밋으로 같은 보고를 다시 만들었습니다. 출처와 공백 제외 표지 82자에서 49자, 마지막 장 105자에서 83자로 줄었습니다. 복귀선은 양 끝이 연결된 한 개의 기본 연결선이며, 양쪽 도형 이동 후 저장과 재열기에서 연결을 유지했습니다. 검토자가 PPTX와 PNG를 고치지 않았습니다. [첫 PPTX 받기](skills/presentation-deck/examples/room-booking-connected/report.pptx?raw=1) / [이전과 이번 나란히 보기](skills/presentation-deck/examples/room-booking-connected/comparison.png) / [이동 시험과 검토 기록](skills/presentation-deck/examples/room-booking-connected/README.md)
 

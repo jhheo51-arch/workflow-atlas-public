@@ -1,0 +1,247 @@
+{
+  "slides": [
+    {
+      "slide": 1,
+      "charactersNoSpaces": 61,
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes": [
+        12.0,
+        24.0
+      ],
+      "nativeTables": 0,
+      "middleDotCount": 0,
+      "notesPresent": true,
+      "notesText": "발표 원고\n오늘 요청드릴 결정은 한 교육 과정에서 대기자 자리 제안 절차를 시험하는 것입니다\n. \n기존 신청표와 연락 채널을 그대로 사용합니다\n. \n새 신청 시스템과 자동 알림\n, \n전체 과정 확대는 이번 승인 범위에 포함하지 않습니다\n. \n이 보고는 실제 회사나 이용자 관찰이 없는 가상 실습입니다\n. \n따라서 혼선이 얼마나 자주 발생하는지와 개선 효과는 아직 확인하지 못했습니다\n.\n출처\nhttps://github.com/jhheo51-arch/workflow-atlas-public/blob/989e7960b223709e63a5811506e832d038822c86/skills/presentation-deck/practice/training-waitlist/BRIEF.md",
+      "text": [
+        "교육 대기자 자리 제안",
+        "한 과정 시험 승인안",
+        "가상 실습",
+        ". ",
+        "실제 관찰과 운영 수치 없음",
+        ". ",
+        "출처",
+        ": ",
+        "제공된 교육 대기자 원자료",
+        "기존 신청표와 연락 채널로 진행"
+      ]
+    },
+    {
+      "slide": 2,
+      "charactersNoSpaces": 90,
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes": [
+        12.0,
+        22.0,
+        30.0
+      ],
+      "nativeTables": 0,
+      "middleDotCount": 0,
+      "notesPresent": true,
+      "notesText": "발표 원고\n빈자리가 생기면 운영 담당자가 대기자에게 참가 의사를 묻는 상황을 가정했습니다\n. \n연락했다는 사실을 참가 확정으로 처리하면 아직 답하지 않은 사람을 확정 인원에 넣을 수 있습니다\n. \n반대로 제안한 자리를 보류해 두지 않으면 응답을 기다리는 동안 같은 자리를 다른 사람에게도 제안할 수 있습니다\n. \n두 문제의 실제 발생 빈도는 미확인입니다\n. \n시험에서는 제안과 확정을 구분하는 것이 이 혼선을 막는지 확인합니다\n.\n출처\nhttps://github.com/jhheo51-arch/workflow-atlas-public/blob/989e7960b223709e63a5811506e832d038822c86/skills/presentation-deck/practice/training-waitlist/BRIEF.md",
+      "text": [
+        "연락 발송과 참가 확정을 구분합니다",
+        "가상 실습",
+        ". ",
+        "실제 관찰과 운영 수치 없음",
+        ". ",
+        "출처",
+        ": ",
+        "제공된 교육 대기자 원자료",
+        "2",
+        "미응답을 참가 확정으로 기록",
+        "응답 대기 중 같은 자리 재제안",
+        "발생 가능한 혼선의 가정",
+        ". ",
+        "실제 빈도는 미확인"
+      ]
+    },
+    {
+      "slide": 3,
+      "charactersNoSpaces": 135,
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes": [
+        12.0,
+        20.0,
+        22.0
+      ],
+      "nativeTables": 0,
+      "middleDotCount": 0,
+      "notesPresent": true,
+      "notesText": "발표 원고\n절차는 다음 대기자를 선정하고 남은 자리를 확인하는 데서 시작합니다\n. \n자리가 있으면 한 사람에게 제안하고 응답을 기다립니다\n. \n기다리는 동안 그 자리를 다른 사람에게 동시에 제안하지 않습니다\n. \n아직 답이 없고 기한 전이면 미응답 상태를 유지합니다\n. \n수락한 경우에만 참가 확정으로 바꿉니다\n. \n거절하거나 정해 둔 기한이 지나면 이번 제안을 종료하고 자리를 돌려놓습니다\n. \n이때 바로 다음 사람에게 제안하지 않고\n, \n왼쪽의 대기자 선정과 남은 자리 확인을 다시 거칩니다\n. \n응답 기한의 길이는 아직 미정이며 시험 전에 정해야 합니다\n.\n출처\nhttps://github.com/jhheo51-arch/workflow-atlas-public/blob/989e7960b223709e63a5811506e832d038822c86/skills/presentation-deck/practice/training-waitlist/BRIEF.md",
+      "text": [
+        "수락은 확정, 종료는 자리 재확인",
+        "가상 실습",
+        ". ",
+        "실제 관찰과 운영 수치 없음",
+        ". ",
+        "출처",
+        ": ",
+        "제공된 교육 대기자 원자료",
+        "3",
+        "운영 담당자",
+        "\n참가 확정",
+        "운영 담당자",
+        "\n다음 대기자 선정\n남은 자리 확인",
+        "자리 있음",
+        "운영 담당자",
+        "\n자리 제안 ",
+        "/ ",
+        "응답 대기\n동시 제안 금지\n미응답은 대기 유지",
+        "수락",
+        "거절 ",
+        "/ ",
+        "기한 경과",
+        "운영 담당자",
+        "\n제안 종료\n자리 돌려놓기",
+        "종료 후 재확인"
+      ]
+    },
+    {
+      "slide": 4,
+      "charactersNoSpaces": 98,
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes": [
+        12.0,
+        24.0
+      ],
+      "nativeTables": 1,
+      "middleDotCount": 0,
+      "notesPresent": true,
+      "notesText": "발표 원고\n기존 신청표에는 이 다섯 항목을 구분해 적습니다\n. \n화면은 한 건의 가상 기록을 세로로 펼친 예시입니다\n. \n교육 과정과 제안 대상은 아직 정하지 않았으므로 확인 표시로 남겼고 개인 이름과 연락처는 넣지 않았습니다\n. \n제안 상태가 응답 대기일 때 실제 응답은 미응답으로 기록합니다\n. \n이를 수락이나 거절로 추정하지 않습니다\n. \n기한이 지나 제안을 종료해도 실제 응답이 없었다면 미응답 기록은 유지합니다\n. \n담당자가 상태 기록과 연락을 함께 처리할 수 있는지도 시험에서 확인합니다\n.\n출처\nhttps://github.com/jhheo51-arch/workflow-atlas-public/blob/989e7960b223709e63a5811506e832d038822c86/skills/presentation-deck/practice/training-waitlist/BRIEF.md",
+      "text": [
+        "신청표에 제안 상태와 실제 응답을 나눕니다",
+        "가상 실습",
+        ". ",
+        "실제 관찰과 운영 수치 없음",
+        ". ",
+        "출처",
+        ": ",
+        "제공된 교육 대기자 원자료",
+        "4",
+        "신청표 항목",
+        "가상 기록",
+        "교육 과정",
+        "[",
+        "확인",
+        "]",
+        "제안 대상",
+        "[",
+        "확인",
+        "]",
+        "제안 상태",
+        "응답 대기",
+        "응답 기한",
+        "[",
+        "확인",
+        "]",
+        "실제 응답",
+        "미응답"
+      ]
+    },
+    {
+      "slide": 5,
+      "charactersNoSpaces": 114,
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes": [
+        12.0,
+        20.0,
+        24.0
+      ],
+      "nativeTables": 1,
+      "middleDotCount": 0,
+      "notesPresent": true,
+      "notesText": "발표 원고\n확대 검토에는 두 조건이 동시에 필요합니다\n. \n미응답 확정과 중복 제안을 막을 수 있어야 하고\n, \n기록 및 연락 부담도 감당할 수 있어야 합니다\n. \n제안 종료 뒤 자리 확인을 건너뛰었다면 먼저 절차를 수정하고 다시 시험합니다\n. \n기존에 혼선이 없고 부담만 늘었다면 확대를 보류합니다\n. \n그 밖의 결과는 근거가 부족한 상태로 남기고 추가 확인합니다\n. \n실제 담당자와 시험 일정\n, \n판정 수치는 미정입니다\n. \n시작 전에 이를 정한 뒤 한 과정에서 시험하고 판단할 계획입니다\n.\n출처\nhttps://github.com/jhheo51-arch/workflow-atlas-public/blob/989e7960b223709e63a5811506e832d038822c86/skills/presentation-deck/practice/training-waitlist/BRIEF.md",
+      "text": [
+        "확대할 조건은?",
+        "가상 실습",
+        ". ",
+        "실제 관찰과 운영 수치 없음",
+        ". ",
+        "출처",
+        ": ",
+        "제공된 교육 대기자 원자료",
+        "5",
+        "판정 조건",
+        "결정",
+        "미응답 확정 및 중복 제안 방지\n그리고 기록과 연락 부담 감당",
+        "확대 검토",
+        "제안 종료 후 자리 확인 생략",
+        "절차 수정 후\n재시험",
+        "기존 혼선 없음과 부담만 증가",
+        "확대 보류",
+        "판정 수치 미정"
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "name": "D_to_A",
+      "begin": {
+        "id": "8",
+        "idx": "1"
+      },
+      "end": {
+        "id": "5",
+        "idx": "2"
+      },
+      "validIds": true,
+      "geometry": "bentConnector2"
+    },
+    {
+      "name": "B_to_D",
+      "begin": {
+        "id": "6",
+        "idx": "2"
+      },
+      "end": {
+        "id": "8",
+        "idx": "0"
+      },
+      "validIds": true,
+      "geometry": "straightConnector1"
+    },
+    {
+      "name": "B_to_C",
+      "begin": {
+        "id": "6",
+        "idx": "3"
+      },
+      "end": {
+        "id": "7",
+        "idx": "1"
+      },
+      "validIds": true,
+      "geometry": "straightConnector1"
+    },
+    {
+      "name": "A_to_B",
+      "begin": {
+        "id": "5",
+        "idx": "3"
+      },
+      "end": {
+        "id": "6",
+        "idx": "1"
+      },
+      "validIds": true,
+      "geometry": "straightConnector1"
+    }
+  ],
+  "notesHangulCount": 893,
+  "notesCharactersNoSpace": 929,
+  "timingEstimate": {
+    "assumptionHangulPerMinute": 360,
+    "pauseSeconds": 30,
+    "estimatedSeconds": 179
+  }
+}

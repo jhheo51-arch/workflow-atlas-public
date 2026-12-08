@@ -1,0 +1,746 @@
+[
+  {
+    "font": "Pretendard",
+    "slide": 1,
+    "text": "교육 대기자 자리 제안\r한 과정 시험 승인안",
+    "eastAsiaFont": "Pretendard",
+    "size": 44.0,
+    "shape": "Title"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 1,
+    "text": "가상 실습",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 1,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 1,
+    "text": "실제 관찰과 운영 수치 없음",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 1,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 1,
+    "text": "출처",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 1,
+    "text": ": ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 1,
+    "text": "제공된 교육 대기자 원자료",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 1,
+    "text": "기존 신청표와 연락 채널로 진행",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": "Scope"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "연락 발송과 참가 확정을 구분합니다",
+    "eastAsiaFont": "Pretendard",
+    "size": 36.0,
+    "shape": "Title"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "가상 실습",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "실제 관찰과 운영 수치 없음",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "출처",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": ": ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "제공된 교육 대기자 원자료",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "2",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Page"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "미응답을 참가 확정으로 기록",
+    "eastAsiaFont": "Pretendard",
+    "size": 30.0,
+    "shape": "Scenario1"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "응답 대기 중 같은 자리 재제안",
+    "eastAsiaFont": "Pretendard",
+    "size": 30.0,
+    "shape": "Scenario2"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "발생 가능한 혼선의 가정",
+    "eastAsiaFont": "Pretendard",
+    "size": 22.0,
+    "shape": "EvidenceLimit"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 22.0,
+    "shape": "EvidenceLimit"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 2,
+    "text": "실제 빈도는 미확인",
+    "eastAsiaFont": "Pretendard",
+    "size": 22.0,
+    "shape": "EvidenceLimit"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "수락은 확정, 종료는 자리 재확인",
+    "eastAsiaFont": "Pretendard",
+    "size": 36.0,
+    "shape": "Title"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "가상 실습",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "실제 관찰과 운영 수치 없음",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "출처",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": ": ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "제공된 교육 대기자 원자료",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "3",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Page"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "운영 담당자",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "업무C_참가확정"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "\n참가 확정",
+    "eastAsiaFont": "Pretendard",
+    "size": 22.0,
+    "shape": "업무C_참가확정"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "운영 담당자",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "A_자리확인"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "\n다음 대기자 선정\n남은 자리 확인",
+    "eastAsiaFont": "Pretendard",
+    "size": 22.0,
+    "shape": "A_자리확인"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "자리 있음",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "A_자리있음"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "운영 담당자",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "B_제안대기"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "\n자리 제안 ",
+    "eastAsiaFont": "Pretendard",
+    "size": 22.0,
+    "shape": "B_제안대기"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "/ ",
+    "eastAsiaFont": "Pretendard",
+    "size": 22.0,
+    "shape": "B_제안대기"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "응답 대기\n동시 제안 금지\n미응답은 대기 유지",
+    "eastAsiaFont": "Pretendard",
+    "size": 22.0,
+    "shape": "B_제안대기"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "수락",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "B_수락"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "거절 ",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "B_종료조건"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "/ ",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "B_종료조건"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "기한 경과",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "B_종료조건"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "운영 담당자",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "D_제안종료"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "\n제안 종료\n자리 돌려놓기",
+    "eastAsiaFont": "Pretendard",
+    "size": 22.0,
+    "shape": "D_제안종료"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 3,
+    "text": "종료 후 재확인",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "D_복귀조건"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "신청표에 제안 상태와 실제 응답을 나눕니다",
+    "eastAsiaFont": "Pretendard",
+    "size": 36.0,
+    "shape": "Title"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "가상 실습",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "실제 관찰과 운영 수치 없음",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "출처",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": ": ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "제공된 교육 대기자 원자료",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "4",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Page"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "신청표 항목",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "가상 기록",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "교육 과정",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "[",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "확인",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "]",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "제안 대상",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "[",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "확인",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "]",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "제안 상태",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "응답 대기",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "응답 기한",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "[",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "확인",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "]",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "실제 응답",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 4,
+    "text": "미응답",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "확대할 조건은?",
+    "eastAsiaFont": "Pretendard",
+    "size": 36.0,
+    "shape": "Title"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "가상 실습",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "실제 관찰과 운영 수치 없음",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": ". ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "출처",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": ": ",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "제공된 교육 대기자 원자료",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Source"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "5",
+    "eastAsiaFont": "Pretendard",
+    "size": 12.0,
+    "shape": "Page"
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "판정 조건",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "결정",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "미응답 확정 및 중복 제안 방지\n그리고 기록과 연락 부담 감당",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "확대 검토",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "제안 종료 후 자리 확인 생략",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "절차 수정 후\n재시험",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "기존 혼선 없음과 부담만 증가",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "확대 보류",
+    "eastAsiaFont": "Pretendard",
+    "size": 24.0,
+    "shape": null
+  },
+  {
+    "font": "Pretendard",
+    "slide": 5,
+    "text": "판정 수치 미정",
+    "eastAsiaFont": "Pretendard",
+    "size": 20.0,
+    "shape": "ThresholdLimit"
+  }
+]

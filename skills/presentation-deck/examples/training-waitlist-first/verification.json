@@ -1,0 +1,141 @@
+{
+  "input_commit": "989e7960b223709e63a5811506e832d038822c86",
+  "first_delivery_internal_version": "v2",
+  "parent_modified_first_pptx_or_preview": false,
+  "sha256": {
+    "report.pptx": "272d64214dc50093514b14267ea6f5b951cb44b6e45e027ae25fa8ca9710669d",
+    "preview.png": "007d8b3b79853abdb0c05e03b26fb2bc19264678f2dd1c8aa9418f2d4a7bce37",
+    "movement-tests/before.png": "c725ee93184d17965a76f0f0abf5fe2c02b713b4aaaffe42a01df8ff1c97b5cb",
+    "movement-tests/after-A.png": "62184a95eb2d3b9b340cede8504273d14cb4ff1a1468e279bda6fd493f00fe73",
+    "movement-tests/moved-A.pptx": "413ddba749488dd70dd510e4675f48876394986557997ac3e7b247c9c437e546",
+    "movement-tests/after-B.png": "84d852d5745d0545a8323e07ebaf2ded548b054e4005fd709735ad0d7a679562",
+    "movement-tests/moved-B.pptx": "645eded8506eee2e115bc23c49273ef1900f6e72098ebcefb0e9d34dfaa08ba2",
+    "movement-tests/after-C.png": "10db051fadf6e7f7e4c11707615b6d962a7cef5b41d590ce6db59e2b7dca0aa3",
+    "movement-tests/moved-C.pptx": "31404de7dfef4892894f65cf3b1e63cf7050d7a1c4b82ac74101fb30b1312886",
+    "movement-tests/after-D.png": "d1979f4a16f82e4420dcbe5bcd4bb66b3e4b6248825c0ee72ae092337a8ec6fb",
+    "movement-tests/moved-D.pptx": "79d4dd0a6982640ee406d3f757123e2102c9caf47e12de94fa0e0cd0b7da1aff"
+  },
+  "slides": 5,
+  "notes": 5,
+  "native_tables": 2,
+  "shadow_effects": 0,
+  "macro_project_present": false,
+  "parent_independent_saved_pptx_coordinate_check": [
+    {
+      "unit": "업무A_대기자와자리확인",
+      "movement_pt": [
+        18,
+        12
+      ],
+      "members": [
+        {
+          "name": "A_자리확인",
+          "text": "운영 담당자\n다음 대기자 선정\n남은 자리 확인",
+          "dx_pt": 18.0,
+          "dy_pt": 12.0
+        },
+        {
+          "name": "A_자리있음",
+          "text": "자리 있음",
+          "dx_pt": 18.0,
+          "dy_pt": 12.0
+        }
+      ],
+      "all_connector_targets_preserved": true
+    },
+    {
+      "unit": "업무B_제안과응답대기",
+      "movement_pt": [
+        -18,
+        -12
+      ],
+      "members": [
+        {
+          "name": "B_제안대기",
+          "text": "운영 담당자\n자리 제안 / 응답 대기\n동시 제안 금지\n미응답은 대기 유지",
+          "dx_pt": -18.0,
+          "dy_pt": -12.0
+        },
+        {
+          "name": "B_수락",
+          "text": "수락",
+          "dx_pt": -18.0,
+          "dy_pt": -12.0
+        },
+        {
+          "name": "B_종료조건",
+          "text": "거절 / 기한 경과",
+          "dx_pt": -18.0,
+          "dy_pt": -12.0
+        }
+      ],
+      "all_connector_targets_preserved": true
+    },
+    {
+      "unit": "업무C_참가확정",
+      "movement_pt": [
+        -18,
+        12
+      ],
+      "members": [
+        {
+          "name": "업무C_참가확정",
+          "text": "운영 담당자\n참가 확정",
+          "dx_pt": -18.0,
+          "dy_pt": 12.0
+        }
+      ],
+      "all_connector_targets_preserved": true
+    },
+    {
+      "unit": "업무D_제안종료",
+      "movement_pt": [
+        18,
+        -12
+      ],
+      "members": [
+        {
+          "name": "D_제안종료",
+          "text": "운영 담당자\n제안 종료\n자리 돌려놓기",
+          "dx_pt": 18.0,
+          "dy_pt": -12.0
+        },
+        {
+          "name": "D_복귀조건",
+          "text": "종료 후 재확인",
+          "dx_pt": 18.0,
+          "dy_pt": -12.0
+        }
+      ],
+      "all_connector_targets_preserved": true
+    }
+  ],
+  "coordinate_basis": "OOXML group transforms composed into slide coordinates; pt. Rotated connector bounds not used for member delta checks.",
+  "count_basis": "공백과 출처, 페이지 번호 제외. 제목과 본문 및 표 포함. 문장부호 포함.",
+  "text_counts": [
+    {
+      "slide": 1,
+      "title": 17,
+      "body": 13,
+      "total": 30
+    },
+    {
+      "slide": 5,
+      "title": 7,
+      "body": 75,
+      "total": 82
+    }
+  ],
+  "parent_visual_review": [
+    "all five slides",
+    "after-A.png",
+    "after-B.png",
+    "after-C.png",
+    "after-D.png"
+  ],
+  "runtime_test": "PowerPoint 16.0 COM Select, move, save, reopen by producer; parent reviewed script and independently checked saved coordinates",
+  "mouse_drag_tested": false,
+  "independent_conversation": true,
+  "isolated_filesystem": false,
+  "actual_read_aloud_measured": false
+}
