@@ -26,6 +26,8 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 **역할명과 라벨이 함께 움직이는 새 주제 첫 제출본**. 새 에이전트에게 고정 커밋 링크 하나만 전달해 교육 대기자 보고를 제작시켰습니다. 네 업무를 각각 이동하고 저장 후 다시 열어 본체, 역할명과 소속 라벨의 동반 이동 및 연결 유지를 확인했습니다. PPTX와 PNG는 검토자가 수정하지 않은 첫 제출본입니다. [첫 PPTX 받기](skills/presentation-deck/examples/training-waitlist-first/report.pptx?raw=1) / [이동 사용법과 검토 기록](skills/presentation-deck/examples/training-waitlist-first/README.md)
 
+검증 범위: 위 이동 결과는 PowerPoint COM 좌표 변경 시험입니다. 실제 마우스 검사는 앱 제어 초기화 오류로 아직 수행하지 못했습니다. [마우스 검사 시도와 남은 확인](skills/presentation-deck/examples/training-waitlist-first/mouse-check-20261208.md)
+
 [![교육 대기자 보고 첫 제출본](skills/presentation-deck/examples/training-waitlist-first/preview.png)](skills/presentation-deck/examples/training-waitlist-first/preview.png)
 
 **짧은 표지와 실제 연결선의 첫 제출본**. 새 에이전트가 보완한 고정 커밋으로 같은 보고를 다시 만들었습니다. 출처와 공백 제외 표지 82자에서 49자, 마지막 장 105자에서 83자로 줄었습니다. 복귀선은 양 끝이 연결된 한 개의 기본 연결선이며, 양쪽 도형 이동 후 저장과 재열기에서 연결을 유지했습니다. 검토자가 PPTX와 PNG를 고치지 않았습니다. [첫 PPTX 받기](skills/presentation-deck/examples/room-booking-connected/report.pptx?raw=1) / [이전과 이번 나란히 보기](skills/presentation-deck/examples/room-booking-connected/comparison.png) / [이동 시험과 검토 기록](skills/presentation-deck/examples/room-booking-connected/README.md)
