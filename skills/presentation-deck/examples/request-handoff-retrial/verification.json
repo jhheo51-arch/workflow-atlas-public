@@ -1,0 +1,89 @@
+{
+  "tested_commits": [
+    "99733c66b66f86d7610d09301847ef17af7df3a1",
+    "001a3eeab37ac8639a9148d9336ae23d26b09947"
+  ],
+  "assessor_modified_submitted_pptx_or_preview": false,
+  "files": {
+    "attempt-1/preview.png": "521476b2a0c1e60090f13409220e417f9efdc6277d71f722a517f40486eaf371",
+    "attempt-1/report.pptx": "726d0f575efefd8b4b478de2d2417ea1c9a5a3a3df6d6a4282069d4e6cf73664",
+    "attempt-2/preview.png": "148a666dc0689783f32789e61d9516b0765f1ab5f54e74e40fdd21c3613ffb93",
+    "attempt-2/report.pptx": "a61b2ad28fe8d31586d932dc0efe360704f3addac7958b94ea48343a2c11cb10"
+  },
+  "slides": {
+    "attempt-1": [
+      {
+        "slide": 1,
+        "body_characters_excluding_whitespace": 57,
+        "native_tables": 0,
+        "native_connectors_including_rules": 0,
+        "shadow_effects": 0
+      },
+      {
+        "slide": 2,
+        "body_characters_excluding_whitespace": 85,
+        "native_tables": 0,
+        "native_connectors_including_rules": 0,
+        "shadow_effects": 0
+      },
+      {
+        "slide": 3,
+        "body_characters_excluding_whitespace": 68,
+        "native_tables": 0,
+        "native_connectors_including_rules": 5,
+        "shadow_effects": 0
+      },
+      {
+        "slide": 4,
+        "body_characters_excluding_whitespace": 97,
+        "native_tables": 1,
+        "native_connectors_including_rules": 0,
+        "shadow_effects": 0
+      },
+      {
+        "slide": 5,
+        "body_characters_excluding_whitespace": 107,
+        "native_tables": 1,
+        "native_connectors_including_rules": 0,
+        "shadow_effects": 0
+      }
+    ],
+    "attempt-2": [
+      {
+        "slide": 1,
+        "body_characters_excluding_whitespace": 60,
+        "native_tables": 0,
+        "native_connectors_including_rules": 0,
+        "shadow_effects": 0
+      },
+      {
+        "slide": 2,
+        "body_characters_excluding_whitespace": 76,
+        "native_tables": 0,
+        "native_connectors_including_rules": 1,
+        "shadow_effects": 0
+      },
+      {
+        "slide": 3,
+        "body_characters_excluding_whitespace": 65,
+        "native_tables": 0,
+        "native_connectors_including_rules": 5,
+        "shadow_effects": 0
+      },
+      {
+        "slide": 4,
+        "body_characters_excluding_whitespace": 68,
+        "native_tables": 1,
+        "native_connectors_including_rules": 0,
+        "shadow_effects": 0
+      },
+      {
+        "slide": 5,
+        "body_characters_excluding_whitespace": 83,
+        "native_tables": 1,
+        "native_connectors_including_rules": 3,
+        "shadow_effects": 0
+      }
+    ]
+  }
+}

@@ -16,9 +16,9 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
-**도형 기준 보완 후 독립 첫 전달본**. 새 에이전트가 고정 커밋 링크만 받고 만든 가상 ‘담당 수락 확인’ 보고입니다. 상태 전환과 담당 재지정 분기, 가상 기록 화면을 다섯 장에 담았습니다. 검토자가 PPTX와 PNG를 고치지 않았습니다. [첫 PPTX 받기](skills/presentation-deck/examples/request-handoff-first/report.pptx?raw=1) / [전체 미리보기](skills/presentation-deck/examples/request-handoff-first/preview.png) / [검증과 남은 개선점](skills/presentation-deck/examples/request-handoff-first/README.md)
+**표지와 복귀 경로, 판정표 재실습**. 새 에이전트에게 고정 링크 하나만 주고 같은 가상 보고를 다시 제작했습니다. 두 번째 재실습에서 승인 요청 통합과 재지정 후 수락 대기 복귀, 마지막 장 106자에서 83자로 축소를 확인했습니다. 검토자가 PPTX와 PNG를 고치지 않았습니다. [이번 첫 PPTX 받기](skills/presentation-deck/examples/request-handoff-retrial/attempt-2/report.pptx?raw=1) / [전후 비교](skills/presentation-deck/examples/request-handoff-retrial/comparison.png) / [두 차례 결과와 검증 범위](skills/presentation-deck/examples/request-handoff-retrial/README.md) / [이전 첫 결과물](skills/presentation-deck/examples/request-handoff-first/README.md)
 
-[![담당 수락 확인 보고 첫 전달본 다섯 장](skills/presentation-deck/examples/request-handoff-first/preview.png)](skills/presentation-deck/examples/request-handoff-first/preview.png)
+[![담당 수락 확인 보고 재실습 첫 전달본 다섯 장](skills/presentation-deck/examples/request-handoff-retrial/attempt-2/preview.png)](skills/presentation-deck/examples/request-handoff-retrial/attempt-2/preview.png)
 
 [새 주제의 독립 제작 과제](skills/presentation-deck/practice/request-handoff/BRIEF.md)는 사내 요청의 전달과 담당 수락을 구분하는 3분 업무 보고입니다. 스킬과 공통 디자인 기준을 읽고 관계를 설명하는 도형을 선택하는 실습입니다.
 
