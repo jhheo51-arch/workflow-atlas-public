@@ -1,0 +1,84 @@
+{
+  "before_sha256": "07d6052e008cdaaeec2d8a3a377659adb0ab2ad3c055cfeb3990e851c917e812",
+  "after_sha256": "b21893ea8379195765796451b1deb550461c22cd80cd5fc07097a6fc1a17c050",
+  "slide": 3,
+  "group": "A-Group",
+  "dx_pt": -15.5,
+  "dy_pt": 7.9999,
+  "objects": [
+    {
+      "name": "A-Group",
+      "text": null,
+      "dx_pt": -15.5,
+      "dy_pt": 7.9999
+    },
+    {
+      "name": "A-Body",
+      "text": "고장 접수",
+      "dx_pt": -15.5,
+      "dy_pt": 7.9999
+    },
+    {
+      "name": "A-Role",
+      "text": "접수 담당",
+      "dx_pt": -15.5,
+      "dy_pt": 7.9999
+    },
+    {
+      "name": "A-Label",
+      "text": "접수표",
+      "dx_pt": -15.5,
+      "dy_pt": 7.9999
+    }
+  ],
+  "connectors": [
+    {
+      "name": "A-B",
+      "start": {
+        "id": "4",
+        "idx": "3"
+      },
+      "end": {
+        "id": "6",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "B-C",
+      "start": {
+        "id": "6",
+        "idx": "3"
+      },
+      "end": {
+        "id": "8",
+        "idx": "1"
+      },
+      "preserved": true
+    },
+    {
+      "name": "C-D",
+      "start": {
+        "id": "8",
+        "idx": "2"
+      },
+      "end": {
+        "id": "10",
+        "idx": "0"
+      },
+      "preserved": true
+    },
+    {
+      "name": "C-B-return",
+      "start": {
+        "id": "8",
+        "idx": "0"
+      },
+      "end": {
+        "id": "6",
+        "idx": "0"
+      },
+      "preserved": true
+    }
+  ]
+}

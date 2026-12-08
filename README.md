@@ -24,7 +24,7 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
-**진행 중인 새 주제: 시설 고장 접수와 재확인.** 공개 커밋만 받은 새 에이전트의 현재 후보를 보존했습니다. 글자 40개와 초기 선택 경계 10개 쌍은 확인했지만 **실제 마우스 선택과 드래그는 미검증**입니다. 검수 완료본과 구분해 게시합니다. [현재 PPTX](skills/presentation-deck/examples/facility-repair-draft/report.pptx?raw=1) / [네 장 미리보기](skills/presentation-deck/examples/facility-repair-draft/preview.png) / [완료 항목과 중단 상태](skills/presentation-deck/examples/facility-repair-draft/README.md)
+**진행 중인 새 주제: 시설 고장 접수와 재확인.** 공개 커밋만 받은 새 에이전트의 후보를 보존했습니다. 글자 40개와 초기 선택 경계 10개 쌍을 확인했고, **접수 업무 A의 실제 드래그 1회**에서 역할명과 라벨 및 연결 유지를 확인했습니다. 다른 업무와 제목 쪽 경계, 복귀선 근접 이동은 제어 중단으로 미검증입니다. [현재 PPTX](skills/presentation-deck/examples/facility-repair-draft/report.pptx?raw=1) / [네 장 미리보기](skills/presentation-deck/examples/facility-repair-draft/preview.png) / [실제 입력과 전후 화면](skills/presentation-deck/examples/facility-repair-draft/mouse-check-20261208/README.md)
 
 **선택 여백과 실제 드래그를 확인한 첫 제출본.** 새 에이전트가 공개 커밋만 보고 만든 가상 출입 신청 보고입니다. 사용자가 선택한 검증 완료 후보를 검토자가 수정하지 않고 보존했습니다. 글자 32개, 초기 선택 간격 10개 쌍과 실제 드래그 7회를 확인했습니다. 최종 후보의 오선택과 무이동은 0회이며 제출 전 실패 이력은 별도로 공개합니다. [첫 PPTX 받기](skills/presentation-deck/examples/access-request-selection-first/report.pptx?raw=1) / [시험별 화면과 검증 기록](skills/presentation-deck/examples/access-request-selection-first/README.md)
 

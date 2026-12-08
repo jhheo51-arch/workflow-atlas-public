@@ -1,0 +1,568 @@
+{
+  "1": [
+    {
+      "id": "2",
+      "name": "Title",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 36.0,
+      "w_pt": 864.0,
+      "h_pt": 94.0,
+      "text": "회의실 설비 고장에\n재확인 절차를 시범 적용합니다",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        36.0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Source",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 507.0,
+      "w_pt": 820.0,
+      "h_pt": 20.0,
+      "text": "가상 업무 설계 예시 | 실제 운영 자료와 성과 없음",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        12.0
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Scope",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 230.0,
+      "w_pt": 860.0,
+      "h_pt": 95.0,
+      "text": "대상  비긴급 회의실 설비 고장\n범위  접수부터 수리 후 사용 확인까지",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        26.0
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Boundary",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 366.9999,
+      "w_pt": 860.0,
+      "h_pt": 45.0,
+      "text": "안전 사고와 긴급 고장은 기존 비상 대응 절차 적용",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    }
+  ],
+  "2": [
+    {
+      "id": "2",
+      "name": "Title",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 35.9999,
+      "w_pt": 864.0,
+      "h_pt": 94.0,
+      "text": "종료 근거가 남는 접수표를 사용합니다",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        36.0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Source",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 507.0,
+      "w_pt": 820.0,
+      "h_pt": 20.0,
+      "text": "가상 업무 설계 예시 | 실제 운영 자료와 성과 없음",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        12.0
+      ]
+    },
+    {
+      "id": "4",
+      "name": "IntakeTable",
+      "type": "graphicFrame",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 165.0,
+      "w_pt": 864.0,
+      "h_pt": 295.0,
+      "text": "기록 항목가상 입력 예시위치와 증상회의실 [확인] / 화면 연결 안 됨수리 내용조치 내용 [확인]이용자 확인같은 연결 동작으로 재시험종료 근거정상 확인 기록과 확인자 [확인]",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    }
+  ],
+  "3": [
+    {
+      "id": "2",
+      "name": "Title",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 35.9999,
+      "w_pt": 864.0,
+      "h_pt": 94.0,
+      "text": "증상이 남으면 수리 단계로 되돌립니다",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        36.0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Source",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 507.0,
+      "w_pt": 820.0,
+      "h_pt": 20.0,
+      "text": "가상 업무 설계 예시 | 실제 운영 자료와 성과 없음",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        12.0
+      ]
+    },
+    {
+      "id": "20",
+      "name": "A-Group",
+      "type": "grpSp",
+      "parents": [],
+      "x_pt": 32.5,
+      "y_pt": 237.9999,
+      "w_pt": 290.0,
+      "h_pt": 90.0
+    },
+    {
+      "id": "4",
+      "name": "A-Body",
+      "type": "sp",
+      "parents": [
+        "A-Group"
+      ],
+      "x_pt": 32.5,
+      "y_pt": 237.9999,
+      "w_pt": 180.0,
+      "h_pt": 90.0,
+      "text": "고장 접수",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "5",
+      "name": "A-Role",
+      "type": "sp",
+      "parents": [
+        "A-Group"
+      ],
+      "x_pt": 44.5,
+      "y_pt": 289.9998,
+      "w_pt": 156.0,
+      "h_pt": 29.0,
+      "text": "접수 담당",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "12",
+      "name": "A-Label",
+      "type": "sp",
+      "parents": [
+        "A-Group"
+      ],
+      "x_pt": 222.5,
+      "y_pt": 245.9998,
+      "w_pt": 100.0,
+      "h_pt": 30.0,
+      "text": "접수표",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "21",
+      "name": "B-Group",
+      "type": "grpSp",
+      "parents": [],
+      "x_pt": 370.0,
+      "y_pt": 230.0,
+      "w_pt": 290.0,
+      "h_pt": 90.0
+    },
+    {
+      "id": "6",
+      "name": "B-Body",
+      "type": "sp",
+      "parents": [
+        "B-Group"
+      ],
+      "x_pt": 370.0,
+      "y_pt": 230.0,
+      "w_pt": 180.0,
+      "h_pt": 90.0,
+      "text": "수리와 기록",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "7",
+      "name": "B-Role",
+      "type": "sp",
+      "parents": [
+        "B-Group"
+      ],
+      "x_pt": 382.0,
+      "y_pt": 281.9999,
+      "w_pt": 156.0,
+      "h_pt": 29.0,
+      "text": "시설 담당",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "13",
+      "name": "B-Label",
+      "type": "sp",
+      "parents": [
+        "B-Group"
+      ],
+      "x_pt": 560.0,
+      "y_pt": 237.9999,
+      "w_pt": 100.0,
+      "h_pt": 30.0,
+      "text": "수리 내역",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "22",
+      "name": "C-Group",
+      "type": "grpSp",
+      "parents": [],
+      "x_pt": 692.0,
+      "y_pt": 167.9999,
+      "w_pt": 180.0,
+      "h_pt": 152.0001
+    },
+    {
+      "id": "8",
+      "name": "C-Body",
+      "type": "sp",
+      "parents": [
+        "C-Group"
+      ],
+      "x_pt": 692.0,
+      "y_pt": 230.0,
+      "w_pt": 180.0,
+      "h_pt": 90.0,
+      "text": "사용 재확인",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "9",
+      "name": "C-Role",
+      "type": "sp",
+      "parents": [
+        "C-Group"
+      ],
+      "x_pt": 704.0,
+      "y_pt": 281.9999,
+      "w_pt": 156.0,
+      "h_pt": 29.0,
+      "text": "이용자",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "14",
+      "name": "C-ReturnLabel",
+      "type": "sp",
+      "parents": [
+        "C-Group"
+      ],
+      "x_pt": 692.0,
+      "y_pt": 167.9999,
+      "w_pt": 120.0,
+      "h_pt": 30.0,
+      "text": "증상 남음",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "23",
+      "name": "D-Group",
+      "type": "grpSp",
+      "parents": [],
+      "x_pt": 692.0,
+      "y_pt": 351.9999,
+      "w_pt": 220.0,
+      "h_pt": 143.0001
+    },
+    {
+      "id": "10",
+      "name": "D-Body",
+      "type": "sp",
+      "parents": [
+        "D-Group"
+      ],
+      "x_pt": 692.0,
+      "y_pt": 405.0,
+      "w_pt": 180.0,
+      "h_pt": 90.0,
+      "text": "종료 기록",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    },
+    {
+      "id": "11",
+      "name": "D-Role",
+      "type": "sp",
+      "parents": [
+        "D-Group"
+      ],
+      "x_pt": 704.0,
+      "y_pt": 456.9999,
+      "w_pt": 156.0,
+      "h_pt": 29.0,
+      "text": "접수 담당",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "15",
+      "name": "D-Label",
+      "type": "sp",
+      "parents": [
+        "D-Group"
+      ],
+      "x_pt": 800.0,
+      "y_pt": 351.9999,
+      "w_pt": 112.0,
+      "h_pt": 30.0,
+      "text": "정상 확인",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        20.0
+      ]
+    },
+    {
+      "id": "16",
+      "name": "A-B",
+      "type": "cxnSp",
+      "parents": [],
+      "x_pt": 212.5,
+      "y_pt": 275.0,
+      "w_pt": 157.5,
+      "h_pt": 7.9999,
+      "text": "",
+      "fonts": [],
+      "sizes_pt": [],
+      "start": {
+        "id": "4",
+        "idx": "3"
+      },
+      "end": {
+        "id": "6",
+        "idx": "1"
+      }
+    },
+    {
+      "id": "17",
+      "name": "B-C",
+      "type": "cxnSp",
+      "parents": [],
+      "x_pt": 550.0,
+      "y_pt": 275.0,
+      "w_pt": 142.0,
+      "h_pt": 0.0,
+      "text": "",
+      "fonts": [],
+      "sizes_pt": [],
+      "start": {
+        "id": "6",
+        "idx": "3"
+      },
+      "end": {
+        "id": "8",
+        "idx": "1"
+      }
+    },
+    {
+      "id": "18",
+      "name": "C-D",
+      "type": "cxnSp",
+      "parents": [],
+      "x_pt": 782.0,
+      "y_pt": 320.0,
+      "w_pt": 0.0,
+      "h_pt": 85.0,
+      "text": "",
+      "fonts": [],
+      "sizes_pt": [],
+      "start": {
+        "id": "8",
+        "idx": "2"
+      },
+      "end": {
+        "id": "10",
+        "idx": "0"
+      }
+    },
+    {
+      "id": "19",
+      "name": "C-B-return",
+      "type": "cxnSp",
+      "parents": [],
+      "connector_rotation_degrees": 270.0,
+      "connector_bounds_are_pre_rotation": true,
+      "x_pt": 621.0,
+      "y_pt": 69.0,
+      "w_pt": 1.0,
+      "h_pt": 322.0,
+      "text": "",
+      "fonts": [],
+      "sizes_pt": [],
+      "start": {
+        "id": "8",
+        "idx": "0"
+      },
+      "end": {
+        "id": "6",
+        "idx": "0"
+      }
+    }
+  ],
+  "4": [
+    {
+      "id": "2",
+      "name": "Title",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 35.9999,
+      "w_pt": 864.0,
+      "h_pt": 94.0,
+      "text": "확인 기록이 없으면 종료를 보류합니다",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        36.0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Source",
+      "type": "sp",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 507.0,
+      "w_pt": 820.0,
+      "h_pt": 20.0,
+      "text": "가상 업무 설계 예시 | 실제 운영 자료와 성과 없음",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        12.0
+      ]
+    },
+    {
+      "id": "4",
+      "name": "DecisionTable",
+      "type": "graphicFrame",
+      "parents": [],
+      "x_pt": 48.0,
+      "y_pt": 170.0,
+      "w_pt": 864.0,
+      "h_pt": 282.0,
+      "text": "판정 조건결정정상 확인과 확인 기록 모두 있음종료동일 증상이 남음재수리확인자 또는 확인 기록 없음보류",
+      "fonts": [
+        "Pretendard"
+      ],
+      "sizes_pt": [
+        22.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "input_tool": "@oai/sky",
+  "environment": "Windows PowerPoint 16.0",
+  "zoom_percent": 60,
+  "coordinate_system": "window-relative pixels",
+  "window_image_size": [
+    1200,
+    720
+  ],
+  "click": [
+    355,
+    390
+  ],
+  "drag_from": [
+    342,
+    399
+  ],
+  "drag_to": [
+    334,
+    407
+  ],
+  "observed_selection": "A-Group, including A-Body, A-Role, A-Label",
+  "actual_movement_pt": {
+    "x": -15.5,
+    "y": 7.9999
+  },
+  "wrong_selection_observed": 0,
+  "no_movement": 0,
+  "retry": 0,
+  "save_close_reopen": true,
+  "tested_groups": [
+    "A-Group"
+  ],
+  "untested": [
+    "B-Group",
+    "C-Group",
+    "D-Group",
+    "title-facing boundary",
+    "return-path proximity"
+  ],
+  "interruption": "Computer Use reported physical Escape. Agent sent no Escape; input origin and cause unverified.",
+  "before_sha256": "07d6052e008cdaaeec2d8a3a377659adb0ab2ad3c055cfeb3990e851c917e812",
+  "after_sha256": "b21893ea8379195765796451b1deb550461c22cd80cd5fc07097a6fc1a17c050"
+}

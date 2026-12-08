@@ -141,7 +141,7 @@
 
 ### 진행 중인 검증 사례
 
-[시설 고장 접수와 재확인](../examples/facility-repair-draft/README.md)은 새 에이전트가 다른 주제로 만든 중간 공개본이다. [PPTX](../examples/facility-repair-draft/report.pptx?raw=1)와 [미리보기](../examples/facility-repair-draft/preview.png)를 볼 수 있다. 글자와 초기 선택 경계는 확인했으나 실제 드래그는 미검증이다. 위 열두 가지 레퍼런스의 검증 완료 범위와 섞지 않는다.
+[시설 고장 접수와 재확인](../examples/facility-repair-draft/README.md)은 새 에이전트가 다른 주제로 만든 중간 공개본이다. [PPTX](../examples/facility-repair-draft/report.pptx?raw=1)와 [미리보기](../examples/facility-repair-draft/preview.png)를 볼 수 있다. 글자와 초기 선택 경계에 이어 [A의 실제 드래그](../examples/facility-repair-draft/mouse-check-20261208/README.md)를 확인했다. 다른 업무와 제목 쪽 경계 및 복귀선 근접 이동은 미검증이다. 위 열두 가지 레퍼런스의 검증 완료 범위와 섞지 않는다.
 
 
 ### 사용 제한
