@@ -18,6 +18,8 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 발표 기본 서체는 **Pretendard**입니다. 색상과 배치뿐 아니라 줄간격, 도형 내부 여백, 표 행 높이와 서체 대체까지 공통 기준을 적용합니다. [공통 제작 기준](skills/presentation-deck/design-guide.md) / [디자인 기준의 비판 검토](skills/presentation-deck/design-review-20261208.md)
 
+**같은 보고 재실습**. 최신 스킬로 같은 원자료를 다시 제작했습니다. 가상 화면과 좌우 비교는 개선됐고 전체 글자량은 거의 같았습니다. [이전과 이번 나란히 보기](skills/presentation-deck/examples/document-version-retrial/comparison.png) / [이번 첫 PPTX](skills/presentation-deck/examples/document-version-retrial/report.pptx?raw=1) / [15개 기업 자료 조사와 장별 평가](skills/presentation-deck/corporate-deck-review-20261208.md)
+
 **중복과 그림자 독립 실습**. 가상 공용 문서의 최신본 표시 제안입니다. 첫 전달본의 글꼴과 그림자는 기준을 충족했고, 별도 디자인 평가자가 중복 문장과 비교 구조의 개선점을 찾았습니다. [첫 PPTX](skills/presentation-deck/examples/document-version/report.pptx?raw=1) / [미리보기](skills/presentation-deck/examples/document-version/preview.png) / [장별 평가](skills/presentation-deck/design-review-20261208.md#5a1d4a8-독립-제작과-아트디렉터-역할-평가)
 
 **새 에이전트의 첫 전달본**. 가상의 공용 장비 반납 상태 시범 운영을 제안하는 네 장 보고입니다. 공개 커밋 f8e2995와 제작 과제만 읽고 Pretendard, 제목 36pt, 본문과 표 22pt 이상을 적용했습니다. 검토자가 편집하지 않은 파일입니다. [PPTX 받기](skills/presentation-deck/examples/equipment-return/report.pptx?raw=1) / [전체 미리보기](skills/presentation-deck/examples/equipment-return/preview.png) / [검토 결과](skills/presentation-deck/design-review-20261208.md#f8e2995-독립-실습-결과)
