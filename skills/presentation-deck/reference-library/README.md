@@ -100,6 +100,8 @@
 
 ### 9. 제안과 확정 및 자리 반환
 
+**최신 편집 참고본:** [마우스 검증 후 개선 PPTX](../examples/training-waitlist-mouse/report.pptx?raw=1) / [전체 미리보기](../examples/training-waitlist-mouse/preview.png) / [실제 드래그 전후와 검증 범위](../examples/training-waitlist-mouse/README.md). 역할명과 라벨, 연결의 동반 이동을 확인하고 좁았던 라벨 초기 위치를 조정했다. 아래는 보존한 첫 제출본이다.
+
 [PPTX](../examples/training-waitlist-first/report.pptx?raw=1) / [미리보기](../examples/training-waitlist-first/preview.png) / [검토 기록과 이동 사용법](../examples/training-waitlist-first/README.md) / [실습 원자료](../practice/training-waitlist/BRIEF.md)
 
 [![교육 대기자의 자리 제안과 응답 확인](../examples/training-waitlist-first/preview.png)](../examples/training-waitlist-first/preview.png)

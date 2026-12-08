@@ -1,0 +1,765 @@
+{
+  "date": "2026-12-08",
+  "application": "Windows PowerPoint 16.0",
+  "input": "Actual pointer click and drag via computer-use tools; COM used for saving copies, reopening and PNG export, not test movement.",
+  "hashes": {
+    "original": "272d64214dc50093514b14267ea6f5b951cb44b6e45e027ae25fa8ca9710669d",
+    "revised": "c95bddbb9e0c02cfa421fb37b70fe0bcbdad42b9e02207e8e0bab0587b07bcd3",
+    "original-A": "131c171b5b3bf9d18aae3946e2ae1d017c0d7a1b4952d7f81db7a6a12a38e766",
+    "original-B": "ef6842b7934e5c5346424c346ae527cae91166546a858e5d4b98e0133a6f1f60",
+    "original-C": "5880ddd2fd3011511bec8001df3f246426d2ffada55af2ce21d716edd9ce08e3",
+    "original-D": "cd702684122983cb703dc3d999d754bd25e9f23f36366e3cbfa11eaa2abeca34",
+    "revised-A": "e5c25c0294e6a9d7cb7141a3ada7b98215e5b24cc428aba7178d04a8a7cf5af8",
+    "revised-B": "4e164da9c59288aa808832e22f9e6556058fefe24f6997eb5a8455883929a6b6",
+    "revised-C": "bafdeb0fd6cd003cb6ff34515b22b795163d7066d71c4e2709fcd7b64d4e29cd",
+    "revised-D": "1bb20d3d02f3d1856c9bfee16937da2832f8cf585cf72ec90613bd4d0745d912"
+  },
+  "tests": [
+    {
+      "version": "original",
+      "unit": "A",
+      "motion": [
+        {
+          "name": "업무A_대기자와자리확인",
+          "text": null,
+          "dx_pt": 19.102,
+          "dy_pt": 12.4898
+        },
+        {
+          "name": "A_자리확인",
+          "text": "운영 담당자\n다음 대기자 선정\n남은 자리 확인",
+          "dx_pt": 19.102,
+          "dy_pt": 12.4898
+        },
+        {
+          "name": "A_자리있음",
+          "text": "자리 있음",
+          "dx_pt": 19.102,
+          "dy_pt": 12.4898
+        }
+      ],
+      "connections": [
+        {
+          "name": "D_to_A",
+          "start": {
+            "id": "8",
+            "idx": "1"
+          },
+          "end": {
+            "id": "5",
+            "idx": "2"
+          }
+        },
+        {
+          "name": "B_to_D",
+          "start": {
+            "id": "6",
+            "idx": "2"
+          },
+          "end": {
+            "id": "8",
+            "idx": "0"
+          }
+        },
+        {
+          "name": "B_to_C",
+          "start": {
+            "id": "6",
+            "idx": "3"
+          },
+          "end": {
+            "id": "7",
+            "idx": "1"
+          }
+        },
+        {
+          "name": "A_to_B",
+          "start": {
+            "id": "5",
+            "idx": "3"
+          },
+          "end": {
+            "id": "6",
+            "idx": "1"
+          }
+        }
+      ],
+      "saved_copy_reopened": true,
+      "screenshot": "ui/original-A.png",
+      "render": "tests/original-A.png"
+    },
+    {
+      "version": "original",
+      "unit": "B",
+      "motion": [
+        {
+          "name": "업무B_제안과응답대기",
+          "text": null,
+          "dx_pt": -18.3674,
+          "dy_pt": -15.9055
+        },
+        {
+          "name": "B_제안대기",
+          "text": "운영 담당자\n자리 제안 / 응답 대기\n동시 제안 금지\n미응답은 대기 유지",
+          "dx_pt": -18.3674,
+          "dy_pt": -15.9055
+        },
+        {
+          "name": "B_수락",
+          "text": "수락",
+          "dx_pt": -18.3674,
+          "dy_pt": -15.9055
+        },
+        {
+          "name": "B_종료조건",
+          "text": "거절 / 기한 경과",
+          "dx_pt": -18.3674,
+          "dy_pt": -15.9055
+        }
+      ],
+      "connections": [
+        {
+          "name": "D_to_A",
+          "start": {
+            "id": "8",
+            "idx": "1"
+          },
+          "end": {
+            "id": "5",
+            "idx": "2"
+          }
+        },
+        {
+          "name": "B_to_D",
+          "start": {
+            "id": "6",
+            "idx": "2"
+          },
+          "end": {
+            "id": "8",
+            "idx": "0"
+          }
+        },
+        {
+          "name": "B_to_C",
+          "start": {
+            "id": "6",
+            "idx": "3"
+          },
+          "end": {
+            "id": "7",
+            "idx": "1"
+          }
+        },
+        {
+          "name": "A_to_B",
+          "start": {
+            "id": "5",
+            "idx": "3"
+          },
+          "end": {
+            "id": "6",
+            "idx": "1"
+          }
+        }
+      ],
+      "saved_copy_reopened": true,
+      "screenshot": "ui/original-B.png",
+      "render": "tests/original-B.png"
+    },
+    {
+      "version": "original",
+      "unit": "C",
+      "motion": [
+        {
+          "name": "업무C_참가확정",
+          "text": "운영 담당자\n참가 확정",
+          "dx_pt": -18.0,
+          "dy_pt": 12.4444
+        }
+      ],
+      "connections": [
+        {
+          "name": "D_to_A",
+          "start": {
+            "id": "8",
+            "idx": "1"
+          },
+          "end": {
+            "id": "5",
+            "idx": "2"
+          }
+        },
+        {
+          "name": "B_to_D",
+          "start": {
+            "id": "6",
+            "idx": "2"
+          },
+          "end": {
+            "id": "8",
+            "idx": "0"
+          }
+        },
+        {
+          "name": "B_to_C",
+          "start": {
+            "id": "6",
+            "idx": "3"
+          },
+          "end": {
+            "id": "7",
+            "idx": "1"
+          }
+        },
+        {
+          "name": "A_to_B",
+          "start": {
+            "id": "5",
+            "idx": "3"
+          },
+          "end": {
+            "id": "6",
+            "idx": "1"
+          }
+        }
+      ],
+      "saved_copy_reopened": true,
+      "screenshot": "ui/original-C.png",
+      "render": "tests/original-C.png"
+    },
+    {
+      "version": "original",
+      "unit": "D",
+      "motion": [
+        {
+          "name": "업무D_제안종료",
+          "text": null,
+          "dx_pt": 17.7777,
+          "dy_pt": -12.4444
+        },
+        {
+          "name": "D_제안종료",
+          "text": "운영 담당자\n제안 종료\n자리 돌려놓기",
+          "dx_pt": 17.7777,
+          "dy_pt": -12.4444
+        },
+        {
+          "name": "D_복귀조건",
+          "text": "종료 후 재확인",
+          "dx_pt": 17.7777,
+          "dy_pt": -12.4444
+        }
+      ],
+      "connections": [
+        {
+          "name": "D_to_A",
+          "start": {
+            "id": "8",
+            "idx": "1"
+          },
+          "end": {
+            "id": "5",
+            "idx": "2"
+          }
+        },
+        {
+          "name": "B_to_D",
+          "start": {
+            "id": "6",
+            "idx": "2"
+          },
+          "end": {
+            "id": "8",
+            "idx": "0"
+          }
+        },
+        {
+          "name": "B_to_C",
+          "start": {
+            "id": "6",
+            "idx": "3"
+          },
+          "end": {
+            "id": "7",
+            "idx": "1"
+          }
+        },
+        {
+          "name": "A_to_B",
+          "start": {
+            "id": "5",
+            "idx": "3"
+          },
+          "end": {
+            "id": "6",
+            "idx": "1"
+          }
+        }
+      ],
+      "saved_copy_reopened": true,
+      "screenshot": "ui/original-D.png",
+      "render": "tests/original-D.png"
+    },
+    {
+      "version": "revised",
+      "unit": "A",
+      "motion": [
+        {
+          "name": "업무A_대기자와자리확인",
+          "text": null,
+          "dx_pt": 18.6667,
+          "dy_pt": 11.5555
+        },
+        {
+          "name": "A_자리확인",
+          "text": "운영 담당자\n다음 대기자 선정\n남은 자리 확인",
+          "dx_pt": 18.6667,
+          "dy_pt": 11.5555
+        },
+        {
+          "name": "A_자리있음",
+          "text": "자리 있음",
+          "dx_pt": 18.6667,
+          "dy_pt": 11.5555
+        }
+      ],
+      "connections": [
+        {
+          "name": "D_to_A",
+          "start": {
+            "id": "8",
+            "idx": "1"
+          },
+          "end": {
+            "id": "5",
+            "idx": "2"
+          }
+        },
+        {
+          "name": "B_to_D",
+          "start": {
+            "id": "6",
+            "idx": "2"
+          },
+          "end": {
+            "id": "8",
+            "idx": "0"
+          }
+        },
+        {
+          "name": "B_to_C",
+          "start": {
+            "id": "6",
+            "idx": "3"
+          },
+          "end": {
+            "id": "7",
+            "idx": "1"
+          }
+        },
+        {
+          "name": "A_to_B",
+          "start": {
+            "id": "5",
+            "idx": "3"
+          },
+          "end": {
+            "id": "6",
+            "idx": "1"
+          }
+        }
+      ],
+      "saved_copy_reopened": true,
+      "screenshot": "ui/revised-A.png",
+      "render": "tests/revised-A.png"
+    },
+    {
+      "version": "revised",
+      "unit": "B",
+      "motion": [
+        {
+          "name": "업무B_제안과응답대기",
+          "text": null,
+          "dx_pt": -18.6667,
+          "dy_pt": -15.9055
+        },
+        {
+          "name": "B_제안대기",
+          "text": "운영 담당자\n자리 제안 / 응답 대기\n동시 제안 금지\n미응답은 대기 유지",
+          "dx_pt": -18.6667,
+          "dy_pt": -15.9055
+        },
+        {
+          "name": "B_수락",
+          "text": "수락",
+          "dx_pt": -18.6667,
+          "dy_pt": -15.9055
+        },
+        {
+          "name": "B_종료조건",
+          "text": "거절 / 기한 경과",
+          "dx_pt": -18.6667,
+          "dy_pt": -15.9055
+        }
+      ],
+      "connections": [
+        {
+          "name": "D_to_A",
+          "start": {
+            "id": "8",
+            "idx": "1"
+          },
+          "end": {
+            "id": "5",
+            "idx": "2"
+          }
+        },
+        {
+          "name": "B_to_D",
+          "start": {
+            "id": "6",
+            "idx": "2"
+          },
+          "end": {
+            "id": "8",
+            "idx": "0"
+          }
+        },
+        {
+          "name": "B_to_C",
+          "start": {
+            "id": "6",
+            "idx": "3"
+          },
+          "end": {
+            "id": "7",
+            "idx": "1"
+          }
+        },
+        {
+          "name": "A_to_B",
+          "start": {
+            "id": "5",
+            "idx": "3"
+          },
+          "end": {
+            "id": "6",
+            "idx": "1"
+          }
+        }
+      ],
+      "saved_copy_reopened": true,
+      "screenshot": "ui/revised-B.png",
+      "render": "tests/revised-B.png"
+    },
+    {
+      "version": "revised",
+      "unit": "C",
+      "motion": [
+        {
+          "name": "업무C_참가확정",
+          "text": "운영 담당자\n참가 확정",
+          "dx_pt": -18.0,
+          "dy_pt": 10.0
+        }
+      ],
+      "connections": [
+        {
+          "name": "D_to_A",
+          "start": {
+            "id": "8",
+            "idx": "1"
+          },
+          "end": {
+            "id": "5",
+            "idx": "2"
+          }
+        },
+        {
+          "name": "B_to_D",
+          "start": {
+            "id": "6",
+            "idx": "2"
+          },
+          "end": {
+            "id": "8",
+            "idx": "0"
+          }
+        },
+        {
+          "name": "B_to_C",
+          "start": {
+            "id": "6",
+            "idx": "3"
+          },
+          "end": {
+            "id": "7",
+            "idx": "1"
+          }
+        },
+        {
+          "name": "A_to_B",
+          "start": {
+            "id": "5",
+            "idx": "3"
+          },
+          "end": {
+            "id": "6",
+            "idx": "1"
+          }
+        }
+      ],
+      "saved_copy_reopened": true,
+      "screenshot": "ui/revised-C.png",
+      "render": "tests/revised-C.png"
+    },
+    {
+      "version": "revised",
+      "unit": "D",
+      "motion": [
+        {
+          "name": "업무D_제안종료",
+          "text": null,
+          "dx_pt": 18.0,
+          "dy_pt": -14.8109
+        },
+        {
+          "name": "D_제안종료",
+          "text": "운영 담당자\n제안 종료\n자리 돌려놓기",
+          "dx_pt": 18.0,
+          "dy_pt": -14.8109
+        },
+        {
+          "name": "D_복귀조건",
+          "text": "종료 후 재확인",
+          "dx_pt": 18.0,
+          "dy_pt": -14.8109
+        }
+      ],
+      "connections": [
+        {
+          "name": "D_to_A",
+          "start": {
+            "id": "8",
+            "idx": "1"
+          },
+          "end": {
+            "id": "5",
+            "idx": "2"
+          }
+        },
+        {
+          "name": "B_to_D",
+          "start": {
+            "id": "6",
+            "idx": "2"
+          },
+          "end": {
+            "id": "8",
+            "idx": "0"
+          }
+        },
+        {
+          "name": "B_to_C",
+          "start": {
+            "id": "6",
+            "idx": "3"
+          },
+          "end": {
+            "id": "7",
+            "idx": "1"
+          }
+        },
+        {
+          "name": "A_to_B",
+          "start": {
+            "id": "5",
+            "idx": "3"
+          },
+          "end": {
+            "id": "6",
+            "idx": "1"
+          }
+        }
+      ],
+      "saved_copy_reopened": true,
+      "screenshot": "ui/revised-D.png",
+      "render": "tests/revised-D.png"
+    }
+  ],
+  "clearance_method": {
+    "resolution": [
+      1280,
+      720
+    ],
+    "text_rgb": [
+      25,
+      51,
+      77
+    ],
+    "line_rgb": [
+      34,
+      86,
+      143
+    ],
+    "per_channel_tolerance_exclusive": 5,
+    "distance": "minimum Euclidean distance between selected solid pixel centers; excludes antialiased fringe",
+    "scope": "three problem corridors, not a whole-slide automated overlap detector"
+  },
+  "clearances": [
+    {
+      "version": "original",
+      "unit": "A",
+      "roi": [
+        375,
+        250,
+        487,
+        335
+      ],
+      "approximate_gap_px": 2.0
+    },
+    {
+      "version": "original",
+      "unit": "B",
+      "roi": [
+        349,
+        245,
+        462,
+        320
+      ],
+      "approximate_gap_px": 1.0
+    },
+    {
+      "version": "original",
+      "unit": "D",
+      "roi": [
+        610,
+        405,
+        851,
+        468
+      ],
+      "approximate_gap_px": 6.08
+    },
+    {
+      "version": "revised",
+      "unit": "A",
+      "roi": [
+        375,
+        250,
+        487,
+        335
+      ],
+      "approximate_gap_px": 14.04
+    },
+    {
+      "version": "revised",
+      "unit": "B",
+      "roi": [
+        349,
+        245,
+        462,
+        320
+      ],
+      "approximate_gap_px": 10.05
+    },
+    {
+      "version": "revised",
+      "unit": "D",
+      "roi": [
+        610,
+        405,
+        851,
+        468
+      ],
+      "approximate_gap_px": 15.65
+    }
+  ],
+  "changed_package_parts": [
+    "ppt/slides/slide3.xml"
+  ],
+  "baseline_changes": [
+    {
+      "name": "A_자리있음",
+      "before": {
+        "id": "9",
+        "name": "A_자리있음",
+        "type": "sp",
+        "parents": [
+          "업무A_대기자와자리확인"
+        ],
+        "x_pt": 267.0,
+        "y_pt": 200.0,
+        "w_pt": 110.0,
+        "h_pt": 21.8109,
+        "text": "자리 있음",
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes_pt": [
+          20.0
+        ]
+      },
+      "after": {
+        "id": "9",
+        "name": "A_자리있음",
+        "type": "sp",
+        "parents": [
+          "업무A_대기자와자리확인"
+        ],
+        "x_pt": 267.0,
+        "y_pt": 190.0,
+        "w_pt": 110.0,
+        "h_pt": 21.8109,
+        "text": "자리 있음",
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes_pt": [
+          20.0
+        ]
+      }
+    },
+    {
+      "name": "B_종료조건",
+      "before": {
+        "id": "11",
+        "name": "B_종료조건",
+        "type": "sp",
+        "parents": [
+          "업무B_제안과응답대기"
+        ],
+        "x_pt": 496.0,
+        "y_pt": 320.0,
+        "w_pt": 210.0,
+        "h_pt": 21.8109,
+        "text": "거절 / 기한 경과",
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes_pt": [
+          20.0
+        ]
+      },
+      "after": {
+        "id": "11",
+        "name": "B_종료조건",
+        "type": "sp",
+        "parents": [
+          "업무B_제안과응답대기"
+        ],
+        "x_pt": 508.0,
+        "y_pt": 320.0,
+        "w_pt": 210.0,
+        "h_pt": 21.8109,
+        "text": "거절 / 기한 경과",
+        "fonts": [
+          "Pretendard"
+        ],
+        "sizes_pt": [
+          20.0
+        ]
+      }
+    }
+  ]
+}

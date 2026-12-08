@@ -26,7 +26,9 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 **역할명과 라벨이 함께 움직이는 새 주제 첫 제출본**. 새 에이전트에게 고정 커밋 링크 하나만 전달해 교육 대기자 보고를 제작시켰습니다. 네 업무를 각각 이동하고 저장 후 다시 열어 본체, 역할명과 소속 라벨의 동반 이동 및 연결 유지를 확인했습니다. PPTX와 PNG는 검토자가 수정하지 않은 첫 제출본입니다. [첫 PPTX 받기](skills/presentation-deck/examples/training-waitlist-first/report.pptx?raw=1) / [이동 사용법과 검토 기록](skills/presentation-deck/examples/training-waitlist-first/README.md)
 
-검증 범위: 위 이동 결과는 PowerPoint COM 좌표 변경 시험입니다. 실제 마우스 검사는 앱 제어 초기화 오류로 아직 수행하지 못했습니다. [마우스 검사 시도와 남은 확인](skills/presentation-deck/examples/training-waitlist-first/mouse-check-20261208.md)
+**실제 마우스 검증과 개선본:** 도구 경로 오류를 해결하고 네 업무를 각각 드래그했습니다. 역할명, 소속 라벨과 연결은 유지됐으며, 좁았던 라벨 두 개의 초기 위치를 조정한 뒤 다시 시험했습니다. 저장 후 재열기와 글자 가림을 확인했습니다. [개선 PPTX 받기](skills/presentation-deck/examples/training-waitlist-mouse/report.pptx?raw=1) / [전후 화면과 실제 이동 범위](skills/presentation-deck/examples/training-waitlist-mouse/README.md) / [개선본 전체 미리보기](skills/presentation-deck/examples/training-waitlist-mouse/preview.png). 첫 제출본과 종전 COM 증거는 그대로 보존했습니다. 큰 재배치와 다른 편집기는 미검증입니다.
+
+[![마우스 이동 후 수정 전후 비교](skills/presentation-deck/examples/training-waitlist-mouse/comparison.png)](skills/presentation-deck/examples/training-waitlist-mouse/comparison.png)
 
 [![교육 대기자 보고 첫 제출본](skills/presentation-deck/examples/training-waitlist-first/preview.png)](skills/presentation-deck/examples/training-waitlist-first/preview.png)
 
