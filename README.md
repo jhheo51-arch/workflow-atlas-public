@@ -16,6 +16,8 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 디자인 기준
 
+[선택 경계와 오선택 방지 기준](skills/presentation-deck/references/selection-clearance.md)을 추가했습니다. 제목 상자와 라벨을 포함한 업무 그룹 사이의 편집 여백을 검사하고 실제 드래그에서 오선택과 재시도를 별도로 기록합니다. [출입 권한 신청 재실습](skills/presentation-deck/practice/access-request/BRIEF.md)으로 확인할 수 있습니다. 기준 보완과 새 결과물의 실제 통과는 구분합니다.
+
 [공통 제작 기준과 12개 기업 선택표](skills/presentation-deck/design-guide.md) / [기업별 문서 폴더](skills/presentation-deck/design.md/) / [2026-12-08 검증 결과](skills/presentation-deck/design-audit-20261208.md)
 
 기업별 문서에 색상 HEX와 용도, 공식 자료의 서체와 실제 제작용 Pretendard, 글자 크기, 여백, 도입과 근거 및 마무리 구조, 도형과 표 규칙을 담았습니다. **공식 자료에서 확인한 값과 Atlas가 제안한 제작값을 구분**하며, 미확인 공식값은 `[확인]`으로 남겼습니다. 65개 글자색과 배경색 조합을 계산해 4.5:1 이상을 확인했습니다. 이 결과는 문서 및 색상 검증이며 12개 스타일의 실제 발표 효과를 검증했다는 뜻은 아닙니다.
