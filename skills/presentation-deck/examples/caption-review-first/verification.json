@@ -1,0 +1,46 @@
+{
+  "source_commit": "9af643c3267267d9e65b1cca8ced57dba761b696",
+  "parent_edited_deck_or_preview": false,
+  "slides": [
+    {
+      "slide": 1,
+      "characters_no_whitespace_excluding_source_page": 39,
+      "native_tables": 0,
+      "shadows": 0
+    },
+    {
+      "slide": 2,
+      "characters_no_whitespace_excluding_source_page": 82,
+      "native_tables": 0,
+      "shadows": 0
+    },
+    {
+      "slide": 3,
+      "characters_no_whitespace_excluding_source_page": 71,
+      "native_tables": 0,
+      "shadows": 0
+    },
+    {
+      "slide": 4,
+      "characters_no_whitespace_excluding_source_page": 79,
+      "native_tables": 1,
+      "shadows": 0
+    },
+    {
+      "slide": 5,
+      "characters_no_whitespace_excluding_source_page": 110,
+      "native_tables": 1,
+      "shadows": 0
+    }
+  ],
+  "files": {
+    "report.pptx": {
+      "sha256": "e7a3736adf5c2acd57c62daa9f2e1dcf02ea22d95e41cab3494defac6212a9f9",
+      "bytes": 41217
+    },
+    "preview.png": {
+      "sha256": "4a3fd0ebefdd76102cbc6b7922e2a68b9616aaef01ac89d8446a20898e8130c9",
+      "bytes": 116062
+    }
+  }
+}

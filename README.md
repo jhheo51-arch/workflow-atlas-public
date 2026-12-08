@@ -16,11 +16,11 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
-**표지와 복귀 경로, 판정표 재실습**. 새 에이전트에게 고정 링크 하나만 주고 같은 가상 보고를 다시 제작했습니다. 두 번째 재실습에서 승인 요청 통합과 재지정 후 수락 대기 복귀, 마지막 장 106자에서 83자로 축소를 확인했습니다. 검토자가 PPTX와 PNG를 고치지 않았습니다. [이번 첫 PPTX 받기](skills/presentation-deck/examples/request-handoff-retrial/attempt-2/report.pptx?raw=1) / [전후 비교](skills/presentation-deck/examples/request-handoff-retrial/comparison.png) / [두 차례 결과와 검증 범위](skills/presentation-deck/examples/request-handoff-retrial/README.md) / [이전 첫 결과물](skills/presentation-deck/examples/request-handoff-first/README.md)
+**다른 주제의 독립 제작 첫 결과물**. 새 에이전트에게 고정 링크 하나만 주고 교육 영상 자막 검수 보고를 만들었습니다. 표지 요청 중복 방지와 수정 후 재검수 복귀를 확인했습니다. 마지막 장은 표로 정리됐지만 제목과 하단 설명을 더 줄일 수 있어 간결성은 부분 충족입니다. 검토자가 고치지 않은 첫 전달본입니다. [첫 PPTX 받기](skills/presentation-deck/examples/caption-review-first/report.pptx?raw=1) / [검토 결과와 사용 제한](skills/presentation-deck/examples/caption-review-first/README.md) / [실습 과제](skills/presentation-deck/practice/caption-review/BRIEF.md)
 
-[![담당 수락 확인 보고 재실습 첫 전달본 다섯 장](skills/presentation-deck/examples/request-handoff-retrial/attempt-2/preview.png)](skills/presentation-deck/examples/request-handoff-retrial/attempt-2/preview.png)
+[![교육 영상 자막 검수 보고 첫 전달본 다섯 장](skills/presentation-deck/examples/caption-review-first/preview.png)](skills/presentation-deck/examples/caption-review-first/preview.png)
 
-[새 주제의 독립 제작 과제](skills/presentation-deck/practice/request-handoff/BRIEF.md)는 사내 요청의 전달과 담당 수락을 구분하는 3분 업무 보고입니다. 스킬과 공통 디자인 기준을 읽고 관계를 설명하는 도형을 선택하는 실습입니다.
+[이전 담당 수락 보고 재실습](skills/presentation-deck/examples/request-handoff-retrial/README.md)에서는 표지 요청 통합과 수락 대기 복귀, 마지막 장 106자에서 83자로 축소를 확인했습니다. [이전 실습 과제](skills/presentation-deck/practice/request-handoff/BRIEF.md)와 원본도 보존했습니다.
 
 **같은 보고 개선본**. 반복 설명을 덜어 제목과 본문을 공백 제외 340자에서 205자로 줄였습니다. 가상 화면, 좌우 비교와 판단표를 크게 배치한 네 장입니다. [PPTX 받기](skills/presentation-deck/examples/document-version-refined/report.pptx?raw=1) / [전후 나란히 보기](skills/presentation-deck/examples/document-version-refined/comparison.png) / [검증과 사용 제한](skills/presentation-deck/examples/document-version-refined/README.md)
 
