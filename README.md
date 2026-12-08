@@ -16,6 +16,17 @@ Codex와 Claude Code로 반복하는 작업의 기준을 한곳에 모았습니�
 
 ## 발표자료 예시
 
+### 같은 3분 보고를 세 가지 디자인으로 보기
+
+두 PNG를 재압축해 줄인 3,782바이트를 같은 자료로 설명합니다. 왼쪽은 취할 행동, 가운데는 전체에서 줄어든 비율, 오른쪽은 파일별 정확한 값에 초점을 맞췄습니다. 미리보기를 누르면 세 장을 크게 볼 수 있습니다.
+
+| 토스 | Apple | 삼성전자 |
+| --- | --- | --- |
+| [![토스형 세 장 미리보기](skills/presentation-deck/examples/style-comparison/toss.png)](skills/presentation-deck/examples/style-comparison/toss.png) | [![Apple형 세 장 미리보기](skills/presentation-deck/examples/style-comparison/apple.png)](skills/presentation-deck/examples/style-comparison/apple.png) | [![삼성전자형 세 장 미리보기](skills/presentation-deck/examples/style-comparison/samsung.png)](skills/presentation-deck/examples/style-comparison/samsung.png) |
+| [PPTX 받기](skills/presentation-deck/examples/style-comparison/toss.pptx?raw=1) / [디자인 기준](skills/presentation-deck/design.md/toss.md) | [PPTX 받기](skills/presentation-deck/examples/style-comparison/apple.pptx?raw=1) / [디자인 기준](skills/presentation-deck/design.md/apple.md) | [PPTX 받기](skills/presentation-deck/examples/style-comparison/samsung.pptx?raw=1) / [디자인 기준](skills/presentation-deck/design.md/samsung.md) |
+
+[12개 기업 디자인 기준과 선택표](skills/presentation-deck/design-guide.md)
+
 **수치 보고 예시**. 공개 이미지 두 장의 재압축 결과를 경영 보고 형식으로 정리했습니다. 대표 숫자, 파일별 비교표와 막대, 다음 배포의 판단 기준을 차례로 볼 수 있습니다. [보고 PPTX](skills/presentation-deck/examples/png-size-review-v2.pptx?raw=1) | [세 장 미리보기](skills/presentation-deck/examples/png-size-review-v2.png) | [적용한 Salesforce 가이드](skills/presentation-deck/design.md/salesforce.md)
 
 금융앱 기획자가 팀장에게 시제품 비교 시험을 요청하는 3분 발표입니다. 가상 이용자 한 명의 관찰 세 건을 네 장에 담았습니다. 아래 이미지를 누르면 크게 볼 수 있습니다.
