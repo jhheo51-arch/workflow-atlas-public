@@ -1,0 +1,127 @@
+{
+  "source": "report.pptx",
+  "slide": 3,
+  "scale_to_960pt": 1.0,
+  "metric": "horizontal OR vertical rectangle separation",
+  "rectangles": [
+    {
+      "name": "Title",
+      "x_pt": 48.0,
+      "y_pt": 35.9999,
+      "w_pt": 864.0,
+      "h_pt": 94.0
+    },
+    {
+      "name": "A-Group",
+      "x_pt": 48.0,
+      "y_pt": 230.0,
+      "w_pt": 290.0,
+      "h_pt": 90.0
+    },
+    {
+      "name": "B-Group",
+      "x_pt": 370.0,
+      "y_pt": 230.0,
+      "w_pt": 290.0,
+      "h_pt": 90.0
+    },
+    {
+      "name": "C-Group",
+      "x_pt": 692.0,
+      "y_pt": 167.9999,
+      "w_pt": 180.0,
+      "h_pt": 152.0001
+    },
+    {
+      "name": "D-Group",
+      "x_pt": 692.0,
+      "y_pt": 351.9999,
+      "w_pt": 220.0,
+      "h_pt": 143.0001
+    }
+  ],
+  "checks": [
+    {
+      "a": "Title",
+      "b": "A-Group",
+      "horizontal_gap_pt": 0,
+      "vertical_gap_pt": 100.0001,
+      "required_gap_pt": 30.0,
+      "pass": true
+    },
+    {
+      "a": "Title",
+      "b": "B-Group",
+      "horizontal_gap_pt": 0,
+      "vertical_gap_pt": 100.0001,
+      "required_gap_pt": 30.0,
+      "pass": true
+    },
+    {
+      "a": "Title",
+      "b": "C-Group",
+      "horizontal_gap_pt": 0,
+      "vertical_gap_pt": 38.0,
+      "required_gap_pt": 30.0,
+      "pass": true
+    },
+    {
+      "a": "Title",
+      "b": "D-Group",
+      "horizontal_gap_pt": 0,
+      "vertical_gap_pt": 222.0,
+      "required_gap_pt": 30.0,
+      "pass": true
+    },
+    {
+      "a": "A-Group",
+      "b": "B-Group",
+      "horizontal_gap_pt": 32.0,
+      "vertical_gap_pt": 0,
+      "required_gap_pt": 24.0,
+      "pass": true
+    },
+    {
+      "a": "A-Group",
+      "b": "C-Group",
+      "horizontal_gap_pt": 354.0,
+      "vertical_gap_pt": 0,
+      "required_gap_pt": 24.0,
+      "pass": true
+    },
+    {
+      "a": "A-Group",
+      "b": "D-Group",
+      "horizontal_gap_pt": 354.0,
+      "vertical_gap_pt": 31.9999,
+      "required_gap_pt": 24.0,
+      "pass": true
+    },
+    {
+      "a": "B-Group",
+      "b": "C-Group",
+      "horizontal_gap_pt": 32.0,
+      "vertical_gap_pt": 0,
+      "required_gap_pt": 24.0,
+      "pass": true
+    },
+    {
+      "a": "B-Group",
+      "b": "D-Group",
+      "horizontal_gap_pt": 32.0,
+      "vertical_gap_pt": 31.9999,
+      "required_gap_pt": 24.0,
+      "pass": true
+    },
+    {
+      "a": "C-Group",
+      "b": "D-Group",
+      "horizontal_gap_pt": 0,
+      "vertical_gap_pt": 31.9999,
+      "required_gap_pt": 24.0,
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "scope": "Named title and specified top-level work units (or all top-level groups by default); single shapes may contain role and task text. Rotation must be rejected by inventory helper. Mouse selection is a separate test."
+}

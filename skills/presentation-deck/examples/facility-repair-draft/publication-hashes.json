@@ -1,0 +1,14 @@
+{
+  "source_commit": "d28f9a363bc937edf712536193746de6cceac7b7",
+  "status": "interim candidate; actual mouse drag unverified",
+  "files": {
+    "report.pptx": {
+      "sha256": "07d6052e008cdaaeec2d8a3a377659adb0ab2ad3c055cfeb3990e851c917e812",
+      "bytes": 57307
+    },
+    "preview.png": {
+      "sha256": "b3b63cf3a5433b00d9786510c5a48249faf1dff2d3e2cf332c00e8db324e3e45",
+      "bytes": 210432
+    }
+  }
+}
